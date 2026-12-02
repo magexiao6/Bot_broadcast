@@ -1073,9 +1073,235 @@
     "zaihua_news/3893",
     "zaihua_news/3894",
     "zaihua_news/3895",
-    "zaihua_news/3896"
+    "zaihua_news/3896",
+    "zaihua_news/3897",
+    "zaihua_news/3898",
+    "zaihua_news/3899",
+    "zaihua_news/3900",
+    "zaihua_news/3901",
+    "zaihua_news/3902",
+    "zaihua_news/3903",
+    "zaihua_news/3904",
+    "zaihua_news/3905",
+    "zaihua_news/3906",
+    "zaihua_news/3907",
+    "zaihua_news/3908",
+    "zaihua_news/3909",
+    "zaihua_news/3910"
   ],
-  "pending": {},
+  "pending": {
+    "zaihua_news/3911": {
+      "id": "zaihua_news/3911",
+      "title": "🤖 Google DeepMind releases open model CellGemma for predicting human cell responses to drugs",
+      "paragraphs": [
+        "On December 1, Google DeepMind released CellGemma, an open model based on Gemma 4, for predicting human cell responses to drugs. Google DeepMind said researchers can use the model to virtually screen thousands of candidate therapies before conducting experiments.",
+        "Google DeepMind"
+      ],
+      "published": "2026-12-02T01:19:19+00:00",
+      "link": "https://t.me/zaihua_news/3911",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/hNmhpSayN_B9KvnNQnIp-E2IBcc27xJAwPDSEpva4PLM8kgTg_nNh51YYBeNA0gmFc0Y623nOKVFSdaclUYC2296_LVXxlnTpf5HQVO6eKhXIvyCf5AMjVt3b7Hr0Dh46avnYtIGMP1Lwi7DdxqmM2UW9hqK7qjhdxlsexKczYLk5ZNZUAKkBBJXe2xvY75AifxNBZ2w7tX0OZojp0vCRZN3sqjT2R7AdQwsaDbgwfLZYQlYF4ZexHkRUksnVX2bp0cnypdXKaN4eJhEa1dIux5QZ2hkJlpJOkic7LvaFJx8fiREJf8xXOu3tzVoIHt8zoKRvhSnOxdsgxqFyH5Ouw.jpg"
+        }
+      ],
+      "media_sent": true,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 1,
+      "text_next_index": 0,
+      "zh_parts": [
+        "🤖 谷歌深度思维发布用于预测人类细胞对药物反应的开源模型 CellGemma",
+        "12 月 1 日，谷歌深度思维发布了基于 Gemma 4 的开源模型 CellGemma，用于预测人类细胞对药物反应。谷歌深度思维表示，研究人员可以在进行实验之前，利用该模型虚拟筛选数千种候选疗法。",
+        "谷歌深度思维"
+      ],
+      "media_failures": 0
+    },
+    "zaihua_news/3912": {
+      "id": "zaihua_news/3912",
+      "title": "🤖 Claude now supports Apple Watch",
+      "paragraphs": [
+        "Claude Support | App Store"
+      ],
+      "published": "2026-12-02T01:24:48+00:00",
+      "link": "https://t.me/zaihua_news/3912",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/DBl0RgflwJHRDMcYiPIbMi00Tt3T_9Jk28VTWMiTI71DsqW0kzZUOxn0KfCgrAY068aCenkkYatLt22XJp8JdxZBb_BtZVHVfJDgcHnyyu6ubdjxTyQe78IxR4JvwpMetbRUs-xEPr6vwmwWQr8LbuVhOtNL1DhXJ8bWTi8cAy3hlwSNl0H4KccGud5LwSbiikE8ZmhieqgpXNVjz5z9QOapCQ23dvtiql8h-bgU-4a5Ij8HobAHtIfigWVBhieV-7ThM6ux5BkH-lUiYfVLf1NLT9LyFXkL8dqf3nA6tYtTB8asvl2KVO_KmRm9WfRdeqWIMpJI2kXtWY4syEIyAQ.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/qT6wI7Fbb19gMJCD9gSfwfALSQYv9FCKS8aHGPq1GOH9tjfI-lz5DKozrBm7ecB1rlqbqdCIjuWyRG0wxEmZsdoqYyAHP38YRSC-kYYGZgOacMDAHam4xvqjvfYrDUlLrE_hltKWmRxGPJhGa6k5W6ztxx9kSyFoe9scV_r9F4BViu_k44jljx_rL3e87uJwVTITLWQDoQNbUSw5UMvEzUJzgOxXbLf04MZWMcTomJDyPU6n1FqIb9i-NTUBPkwoFiuVOVfxmHx9Ws8-j9H0WUXxZFt0dmTk7WIzoU_CdutWvg_mVsDJpRxF9L2DoeAzR1ynOS1IPD7TVklS8D51vg.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3914": {
+      "id": "zaihua_news/3914",
+      "title": "Amazon releases open-weight model Ergo, seen as a US alternative to Chinese models",
+      "paragraphs": [
+        "Amazon released its first self-developed open-weight model Ergo on December 1 at re:Invent. Multiple media outlets said that as the US side considers restricting Chinese models, this is a US-based alternative option.",
+        "Ergo has 1.1 trillion total parameters, uses a MoE architecture, activates 55 billion parameters per token, is now available on Amazon Bedrock, and costs $1 per million input tokens and $3 per million output tokens. Amazon said its benchmark scores rank first or second among open-weight models, second only to Moonshot AI's Kimi, and still behind the closed-source models of OpenAI and Anthropic; the cost of running code is only one-tenth that of Claude Opus 5.5 and 10% lower than Kimi K3.1 Pro.",
+        "AWS"
+      ],
+      "published": "2026-12-02T02:00:51+00:00",
+      "link": "https://t.me/zaihua_news/3914",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/F0agso5gd8IINhETiW-d1n-wpbu3nAuDIW8Xqx3mRkxKTNd7toqLYPvXc9JaqHq5jrOQe9HhGJy9wx-atBsOVWHeLZSf343LnPUevq8I89Ez944BFL7UU5b1CHnY9XrqgzPD0VaT-a4oATweBagriiXwhxps2qvaqW-u3hqJT5a3e_5PNmroW7ELbevCSSrVSaE1XRJXsgiR5w5tb34u_t6-NtyS8kMBDzYHYJHP4F4kJbtJw2fJQjW-haFJKCDFgZNo0fgG0NFSeekaxQm0O2XLay_kLXfzMwDZoGkm4a8C6b7cHNywRGwSozCakxM1BmgjdJXHqep3nITC8keUcQ.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3915": {
+      "id": "zaihua_news/3915",
+      "title": "🤖 OpenAI unveils cybersecurity model GPT-6.2 Cyber, saying the new model has stronger security capabilities and higher Token usage efficiency",
+      "paragraphs": [
+        "On December 2, OpenAI announced the cybersecurity model GPT-6.2 Cyber, saying the new model has stronger cybersecurity capabilities and higher Token usage efficiency. Eligible customers will be able to use the model in advance via OpenAI API, Codex, and Amazon Bedrock.",
+        "As part of expanding cooperation with AWS, OpenAI will provide AWS cloud service credits totaling up to $25 million for cybersecurity projects in critical service industries.",
+        "OpenAI",
+        "Editor: As of press time, GPT has still not reset on schedule as promisedRelated news"
+      ],
+      "published": "2026-12-02T02:11:22+00:00",
+      "link": "https://t.me/zaihua_news/3915",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3916": {
+      "id": "zaihua_news/3916",
+      "title": "Kling AI partners with Dolby to introduce Dolby Vision into an AI video generation platform for the first time",
+      "paragraphs": [
+        "On the evening of December 1, Kling AI announced a collaboration with Dolby, becoming the first worldwide to introduce Dolby Vision into AI video generation workflows. Currently, users in overseas regions can generate Dolby Vision videos through Kling 4.0, delivering brighter highlights, deeper shadows, richer colors, and more vivid image details.",
+        "36kr"
+      ],
+      "published": "2026-12-02T02:49:26+00:00",
+      "link": "https://t.me/zaihua_news/3916",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3917": {
+      "id": "zaihua_news/3917",
+      "title": "France is expected to charge prisoners a detention fee of 5 euros per day",
+      "paragraphs": [
+        "The conservative-dominated French Senate recently voted in favor of a budget amendment during debates on the 2027 budget, requiring prisoners to pay a fee of 5 euros per day. The measure will take effect only after the final version of the public budget bill containing this provision is passed. The budget amendment was proposed by senators from the right-wing Republican Party and passed by vote. The measure requires all prisoners whose sentences have been determined to pay a fixed detention fee of 5 euros per day.",
+        "Jiemian News"
+      ],
+      "published": "2026-12-02T03:31:19+00:00",
+      "link": "https://t.me/zaihua_news/3917",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3918": {
+      "id": "zaihua_news/3918",
+      "title": "🤖 Tibo said that today's GPT reset rollout has been fully completed, and that it will be “reset” again tomorrow. On",
+      "paragraphs": [
+        "🤖 Tibo 12 月 2 日在 X, he said that the rollout of an adjustment caused the GPT reset to take longer than expected, but it has now been fully completed. He said that it will be “reset” again tomorrow and that only a deadline before the end of the day will be given, without announcing a specific time.",
+        "Tibo"
+      ],
+      "published": "2026-12-02T04:50:54+00:00",
+      "link": "https://t.me/zaihua_news/3918",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/pIJczLe4mJohCNqReLw3cQlo9JY7P2iyCet0jvDMBO2lCiKR30dbJNrXObnuhy7eL6Og8O5aYfviEDltCR-9dAiwj905p8IfjhTmZsvQdPvJ8iHHCKFoWtoJZ9YW6ZE7ymKk1KiRaDETO2vwkhU-SZlai-g-sehES7O0ei24KozU3fBXSmjnPKw_qvLFJm-rQ7Fiq2NE9LI7rnB8TqrV0OsB4mADtzz7KWHNY4ZpegkXUGegTYZVg5z3gxMg1wpoI4pK8e3T-eQfPJGRcuJIiKdb6qA_Xka56sNbeWrdaq_guHWur4SCROxWrn7rqltFMWy1Jg_Ne0uOsxDF7x32lw.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3919": {
+      "id": "zaihua_news/3919",
+      "title": "👁️ Tencent plans to cut up to half of its Nvidia budget; Alibaba and ByteDance simultaneously increase domestic computing power",
+      "paragraphs": [
+        "As the United States tightens restrictions on leasing high-end computing power for overseas data centers, Tencent, Alibaba and ByteDance are shifting part of their 2027 budgets for Nvidia chips and computing power to domestic chips. Tencent originally planned to spend at least RMB 30 billion next year to purchase Nvidia chips, and now plans to redirect up to half of that budget to domestic sources; Alibaba and ByteDance, which have larger Nvidia budgets, are also advancing the shift in parallel.",
+        "Tencent plans to increase procurement from Huawei and Enflame Technology; Alibaba is increasing its use of self-developed Pingtouge chips; ByteDance, while ramping up self-development, continues to purchase Huawei and Cambricon chips. Constrained by tighter advanced-process foundry capacity and limits on domestic capacity expansion, domestic production capacity will still struggle to meet demand in the short term. Tencent's total spending next year is expected to decline, and Alibaba may also lower its long-term target of 20 gigawatts of data centers.",
+        "Reuters"
+      ],
+      "published": "2026-12-02T05:34:55+00:00",
+      "link": "https://t.me/zaihua_news/3919",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3920": {
+      "id": "zaihua_news/3920",
+      "title": "Republicans on the U.S. House Foreign Affairs Committee release five points from the closed-door questioning of 黄仁勋",
+      "paragraphs": [
+        "On December 1 local time, Republicans on the U.S. House Foreign Affairs Committee released five key points from the closed-door questioning of Nvidia CEO 黄仁勋. 黄仁勋 said:",
+        "- Does not recall the chip sales volume to Megaspeed or the reason supply was stopped\n- Does not remember whether he disclosed an extramarital affair as required by security clearance requirements\n- Is not familiar with the military uses of chips, and such judgments are left to the U.S. government\n- Has seen reports of AI chip smuggling and does not deny that smuggling exists\n- Export compliance and customer due diligence are handled by General Counsel Teter",
+        "Teter is scheduled to be questioned on December 2.",
+        "Republican Foreign Affairs Committee"
+      ],
+      "published": "2026-12-02T06:00:56+00:00",
+      "link": "https://t.me/zaihua_news/3920",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn5.telesco.pe/file/s4z7SnreIwb5DS9_1HI0Wqi2WZO5l23zwGoDoBo4_US6tO4BgMqhuEUk1PAfrhEmNNzaKkmkE4WXB7MQzmGzvfXkl1mjISyavF90DFRLobfeC0V2WHf6b6_FmXSwJ12B16ldzoTRuGXohRaVQVWxvvmRVvO-CzoVfHiiouhu3HUf0JzVKZWM3rLJDzgHehFAhpLi-aHiVO6yw-Xr75JNZScPVXvM8SWj6oH_kJU7C-Rm930K_A-3RYRuq7r9hZThjeEDaHFZvLOSB5W_zLUosbcI5o0mGn5bduP-41vIjrEmnawPA-fuQ5kws2WqWldGRkDJL86_tP5v46_lbOwiUw.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3921": {
+      "id": "zaihua_news/3921",
+      "title": "Zhipu launches the GLM-5.4 API, priced the same as GLM-5.3",
+      "paragraphs": [
+        "On December 2, Zhipu announced that the GLM-5.4 API is now live. Developers can call it through the Z.ai API platform or partner channels, at the same price as GLM-5.3. Zhipu said that GLM-5.4 adopts the Loop Transformer architecture and has improved model performance.",
+        "Z.ai"
+      ],
+      "published": "2026-12-02T06:45:50+00:00",
+      "link": "https://t.me/zaihua_news/3921",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/VnDJFUXQLvhXThM8TPahbLuirc4RZ4qWY3VR_b6cbzsLiqSWNX1uVXkqupL6rw8J8yYZJzmMJV8eldMSU1EtJODSFJFPHU-0LzHqgBwQqamPkzO7xsnYb72rmkHqdDkxBdF0ECBcfJuz7JVk6WtI0BcWLACOyjdEuFXQyLHOyDhNc05EyW_wAq8Jxtpg8WSw-GDhtBMOtl9W4osIzFK8kTSqP6YHwVQeQKeEU70HJyLiVPGhNpplPJ7-TvVEfUlw1tS2CUeozncD6ZWRPOZplmuxSztG8aYA0cIHb5GgoGe_fK67jVif2JsUM5yRU1mh70CJ4mR3yZ0wVE76w-dpLg.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3922": {
+      "id": "zaihua_news/3922",
+      "title": "Microsoft says that a nearly one-day Outlook outage in November may cause nearly $500 million in revenue loss",
+      "paragraphs": [
+        "Microsoft Commercial Business CEO 阿尔托夫 said on December 1 that the nearly one-day Outlook service outage in November is expected to drag down the year-over-year growth rate of Microsoft 365 commercial cloud revenue by 1 to 2 percentage points. CNBC reported that the loss could be nearly $500 million, and Microsoft shares fell 2% that day.",
+        "阿尔托夫 said that users in Europe and Asia were more severely affected, and that Microsoft will bear the corresponding costs in accordance with service-level agreements.",
+        "CNBC"
+      ],
+      "published": "2026-12-02T07:30:52+00:00",
+      "link": "https://t.me/zaihua_news/3922",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    }
+  },
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
@@ -1297,6 +1523,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 3896,
+  "last_seen_post_id": 3922,
   "mode": "gemini_batch_v2"
 }
