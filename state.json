@@ -1087,217 +1087,250 @@
     "zaihua_news/3907",
     "zaihua_news/3908",
     "zaihua_news/3909",
-    "zaihua_news/3910"
+    "zaihua_news/3910",
+    "zaihua_news/3911",
+    "zaihua_news/3912",
+    "zaihua_news/3914",
+    "zaihua_news/3915",
+    "zaihua_news/3916",
+    "zaihua_news/3917",
+    "zaihua_news/3918",
+    "zaihua_news/3919",
+    "zaihua_news/3920",
+    "zaihua_news/3921",
+    "zaihua_news/3922",
+    "zaihua_news/3923",
+    "zaihua_news/3924",
+    "zaihua_news/3925",
+    "zaihua_news/3926",
+    "zaihua_news/3927",
+    "zaihua_news/3928",
+    "zaihua_news/3929",
+    "zaihua_news/3930",
+    "zaihua_news/3931",
+    "zaihua_news/3932",
+    "zaihua_news/3933",
+    "zaihua_news/3934",
+    "zaihua_news/3935",
+    "zaihua_news/3936",
+    "zaihua_news/3937",
+    "zaihua_news/3938",
+    "zaihua_news/3939",
+    "zaihua_news/3940"
   ],
   "pending": {
-    "zaihua_news/3911": {
-      "id": "zaihua_news/3911",
-      "title": "🤖 Google DeepMind releases open model CellGemma for predicting human cell responses to drugs",
+    "zaihua_news/3941": {
+      "id": "zaihua_news/3941",
+      "title": "🤖Google will add anti-distillation measures and expand bans on suspicious Gemini accounts",
       "paragraphs": [
-        "On December 1, Google DeepMind released CellGemma, an open model based on Gemma 4, for predicting human cell responses to drugs. Google DeepMind said researchers can use the model to virtually screen thousands of candidate therapies before conducting experiments.",
-        "Google DeepMind"
+        "US media reports that after Anthropic and OpenAI stepped up blocking in recent months, multiple Chinese AI companies are turning to distilling Google's Gemini 4 Carbon and Neon models. Google DeepMind has detected a surge in demand suspected to be for distillation, is banning suspicious accounts, and is preparing to add anti-distillation measures and expand the crackdown on suspicious accounts.",
+        "A Google DeepMind spokesperson said the company continuously tracks such attempts and will disable accounts if evidence of distillation by enterprise accounts is found.",
+        "The Information | HKET"
       ],
-      "published": "2026-12-02T01:19:19+00:00",
-      "link": "https://t.me/zaihua_news/3911",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/hNmhpSayN_B9KvnNQnIp-E2IBcc27xJAwPDSEpva4PLM8kgTg_nNh51YYBeNA0gmFc0Y623nOKVFSdaclUYC2296_LVXxlnTpf5HQVO6eKhXIvyCf5AMjVt3b7Hr0Dh46avnYtIGMP1Lwi7DdxqmM2UW9hqK7qjhdxlsexKczYLk5ZNZUAKkBBJXe2xvY75AifxNBZ2w7tX0OZojp0vCRZN3sqjT2R7AdQwsaDbgwfLZYQlYF4ZexHkRUksnVX2bp0cnypdXKaN4eJhEa1dIux5QZ2hkJlpJOkic7LvaFJx8fiREJf8xXOu3tzVoIHt8zoKRvhSnOxdsgxqFyH5Ouw.jpg"
-        }
-      ],
+      "published": "2026-12-03T02:50:53+00:00",
+      "link": "https://t.me/zaihua_news/3941",
+      "media": [],
       "media_sent": true,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 1,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
       "text_next_index": 0,
       "zh_parts": [
-        "🤖 谷歌深度思维发布用于预测人类细胞对药物反应的开源模型 CellGemma",
-        "12 月 1 日，谷歌深度思维发布了基于 Gemma 4 的开源模型 CellGemma，用于预测人类细胞对药物反应。谷歌深度思维表示，研究人员可以在进行实验之前，利用该模型虚拟筛选数千种候选疗法。",
-        "谷歌深度思维"
-      ],
-      "media_failures": 0
+        "🤖谷歌将增加防蒸馏措施并扩大对可疑Gemini账号的封禁",
+        "美媒报道称，在Anthropic和OpenAI最近几个月加强封锁后，多家中国AI公司正转向蒸馏谷歌的Gemini 4 Carbon和Neon模型。谷歌DeepMind已检测到疑似用于蒸馏的需求激增，正在封禁可疑账号，并准备增加防蒸馏措施并扩大对可疑账号的打击力度。",
+        "谷歌DeepMind发言人表示，该公司会持续追踪此类企图，如果发现企业账号存在蒸馏证据，将禁用该账号。",
+        "The Information | 香港经济日报"
+      ]
     },
-    "zaihua_news/3912": {
-      "id": "zaihua_news/3912",
-      "title": "🤖 Claude now supports Apple Watch",
+    "zaihua_news/3942": {
+      "id": "zaihua_news/3942",
+      "title": "🚘Memory bandwidth bottleneck: Tesla abandons latest automotive AI chip",
       "paragraphs": [
-        "Claude Support | App Store"
+        "According to The Information, Tesla has canceled its next-generation Full Self-Driving chip, AI 4.5. Musk decided to abandon it due to memory bandwidth issues encountered during development, and Tesla needs to reconsider its automotive hardware strategy.",
+        "Just 10 days ago, Musk publicly lowered the memory specifications for the chip, saying that due to high memory prices, Tesla would reduce the planned memory capacity per chip from 32 GB to 24 GB.",
+        "The Information | Reuters"
       ],
-      "published": "2026-12-02T01:24:48+00:00",
-      "link": "https://t.me/zaihua_news/3912",
+      "published": "2026-12-03T03:40:24+00:00",
+      "link": "https://t.me/zaihua_news/3942",
       "media": [
         {
           "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/DBl0RgflwJHRDMcYiPIbMi00Tt3T_9Jk28VTWMiTI71DsqW0kzZUOxn0KfCgrAY068aCenkkYatLt22XJp8JdxZBb_BtZVHVfJDgcHnyyu6ubdjxTyQe78IxR4JvwpMetbRUs-xEPr6vwmwWQr8LbuVhOtNL1DhXJ8bWTi8cAy3hlwSNl0H4KccGud5LwSbiikE8ZmhieqgpXNVjz5z9QOapCQ23dvtiql8h-bgU-4a5Ij8HobAHtIfigWVBhieV-7ThM6ux5BkH-lUiYfVLf1NLT9LyFXkL8dqf3nA6tYtTB8asvl2KVO_KmRm9WfRdeqWIMpJI2kXtWY4syEIyAQ.jpg"
+          "url": "https://cdn1.telesco.pe/file/T5D00sdU-NUGxFD7CdYponjWkPIeGevQSQs9WVrdq3rIhcLt79jFydnswWUSBxuz9jGeXYWOaFg4tyNSb6gGzkVlPUvaFElAUpIGwEi3SsTh8EwEZH1toLJddZfDBW0birvu1uJ3_tTbvPcL8UZhBpHKQBjYiHeOA4IykmV-Zjq5izW8k_UTwGv5UrE-S_9EbyjxNA4I-HKf50lvsI5UYw9Tn-7Au0nXCLnYh2PP5QrN_oSrZ38B5O-1LumGdslD00IyT3zMXCd2zxdXG7iac2Jslu97h5W6ojeMcqfEuZD_nuvDhMFGD9EblcJf7vBNZq9I7kzLjiP2lSr69slbuA.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0,
+      "zh_parts": [
+        "🚘内存带宽瓶颈：特斯拉放弃最新车载AI芯片",
+        "据The Information报道，特斯拉已取消其下一代完全自动驾驶芯片AI 4.5。马斯克因开发过程中遇到内存带宽问题决定放弃该芯片，特斯拉需要重新考虑其汽车硬件策略。",
+        "就在10天前，马斯克曾公开下调该芯片的内存规格，称由于内存价格高昂，特斯拉将把每个芯片计划的内存容量从32 GB降至24 GB。",
+        "The Information | 路透社"
+      ]
+    },
+    "zaihua_news/3943": {
+      "id": "zaihua_news/3943",
+      "title": "The Trump administration proposes reducing sugar and increasing protein in school lunches, and unveils the first definition of ultra-processed foods",
+      "paragraphs": [
+        "On December 2, the Trump administration proposed new rules for school lunches, requiring increased protein and whole grains in breakfasts and lunches, eliminating fried foods, banning artificial sweeteners, and limiting sugar content. Health Secretary Robert F. Kennedy Jr. announced the government's first definition of ultra-processed foods the same day, saying it is currently for research use only.",
+        "The new definition covers products containing artificial colors, sweeteners, and preservatives, with exceptions such as infant formula. Both measures must undergo a 30-day public comment period before being finalized.",
+        "Associated Press",
+        "🤩Group member: It's over; they've started doing serious things"
+      ],
+      "published": "2026-12-03T04:02:23+00:00",
+      "link": "https://t.me/zaihua_news/3943",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/lqw02vOHATCpDzG-4w2i3tJXMd4olPZNffS7-DbUEuMv9w-5JIFJ5R2rr7A8r_MuocPxixoQyR9iDUkh-Ogy_Y6cctc8Ytj6DGUvdyGeKNZYn3vIwVHfQQho4bht5_O3n__Zj0AfBR0WMxY74QdNli8gmYo86JTVdV4SKyggh3TGtSq8Vs7kXV4H6uASLfEDruMc9P8r0X6eNszI2EPD8qpilJfiCWM1j3VrFii8FCuWLgCWwhr-AGHsfBe6VV-Bds5fgg4crfVHLBPrUxc_0NayDWyRWRyjGwH6htloVnr0ofjxG4mVNnQiN9DNvwYc3qBBKp7dGhPdrhIroAI9qg.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3944": {
+      "id": "zaihua_news/3944",
+      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly issued a post-quantum cryptography statement:",
+      "paragraphs": [
+        "We strongly support the guidance issued by the U.S. government, urging organizations to adopt algorithms in the U.S. National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration process as quickly as possible. We are working to support organizations and governments in implementing this change on the Internet.",
+        "Anthropic",
+        "On December 1, the U.S. National Security Agency issued a cybersecurity advisory recommending that operators of National Security Systems immediately accelerate migration to post-quantum cryptography (PQC); the first step is to inventory cryptographic assets, upgrade TLS to 1.3, and enable compliant cryptographic configurations. Cryptography engineer Filippo Valsorda said that the advisory effectively excludes 256-bit elliptic curves such as P-256 and Ed25519; RSA 3072 and P-384 can only serve as transitional options, while ML-DSA and ML-KEM are the actual migration targets."
+      ],
+      "published": "2026-12-03T04:50:36+00:00",
+      "link": "https://t.me/zaihua_news/3944",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3945": {
+      "id": "zaihua_news/3945",
+      "title": "Users report that in HarmonyOS 7, double-pressing the power button to bring up the wallet card allows convenient viewing of free short dramas",
+      "paragraphs": [
+        "Recently, multiple users reported that in HarmonyOS 7, when double-pressing the power button to bring up the wallet card interface, a “Free Short Dramas” entry appeared on the page. After clicking this entry, the system jumps to the “Short Dramas” atomic service page provided by Huawei Video. Some users also found that similar short drama entries are not limited to a single card and may even “spread” to other cards (such as bank cards, etc.).",
+        "via a group member"
+      ],
+      "published": "2026-12-03T05:33:28+00:00",
+      "link": "https://t.me/zaihua_news/3945",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn5.telesco.pe/file/B7sulnLboEWXCOolE0G9Ej7DrAsGhiHdkAHj95diAmRX1YiYT_JBhIq_4d8ZG3maq2fvuclF7Zai9cJBPwP1zgbVddy2y1oxhjdJBx6BFioj4ZoaklfOsBfXW3DmXOlbx-GBPfO6D1JlyR2hxoaru__3Hq-oPW3ElWcjnsyP8Q8jg05Z1As07BdZiyEAzr7oMi-RD7RE0s8zPHPj6Ztm1f7EHju2dWquIcxWNDGJ3F_IoFFzaBBEYYL0fmSZYcjbi-pM0A_7-aRkgjx5tmtZImqTUmVuiz9gLHeAL7i56_2Oqwu20r6ycp1kFUNUy4rm--yMOO95nwgxzsts22yG5w.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3946": {
+      "id": "zaihua_news/3946",
+      "title": "Cloudflare Launches Turnstile in Mainland China, Claims Speed Reaches 10 Times the Original",
+      "paragraphs": [
+        "On December 2, Cloudflare launched the Turnstile human verification service in mainland China. The company says verification requests and token validation are now handled by endpoints in mainland China instead of being called across borders, reaching 10 times the original speed.",
+        "This service is included in Turnstile Enterprise and does not require a separate subscription to Cloudflare China Network. Users need to select the China region when creating a widget; it cannot be changed after creation.",
+        "Cloudflare Docs"
+      ],
+      "published": "2026-12-03T06:23:55+00:00",
+      "link": "https://t.me/zaihua_news/3946",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/ORLMYEBE3n_nB-x2xFdZXCS2IMb9ucBrB2FT4s8PILH61JwYtoG58dgtiYxb_wsTRgBzhdwXhD5fKROMpbVJkBohuFRb5NHsVmghflOnUfbJPy0pV5_JI0N4fTu6j1v-DdbAIV3ltNHAl4CKXoDyz8Uy11rDSNWFjkt23RhpSJot2hBnw6E6vqVtnyTTo12lsXFPZhvje7ZvSzJEItz87bxEdLwK_MjkS_todL10hGJpkAFGscQt5l1YywbA7y1WZYIt394xZZwO7CKhcMXn95txbCOghmEC2bwe50nz8W3YrlXEGWC1Lyuw1cDvQXhu2eeJXKIhxPZpoEZ7QcY01A.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3947": {
+      "id": "zaihua_news/3947",
+      "title": "🤖 Anthropic opens local deployment of Claude through AWS AI Factories",
+      "paragraphs": [
+        "On December 2, Anthropic announced that enterprises in approved regions can now run Claude in their own data centers through AWS AI Factories. Model inference is completed entirely locally, and inputs and outputs do not leave the data center.",
+        "Amazon Web Services (AWS) is responsible for building and operating dedicated infrastructure; enterprises provide the data center space, power, and cooling facilities, and use Claude through Amazon Bedrock.",
+        "Anthropic"
+      ],
+      "published": "2026-12-03T07:00:26+00:00",
+      "link": "https://t.me/zaihua_news/3947",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/tfc1HGT_2O2eIHvcie7Z2rvBCnSC-KXhL8LpoxPaxZ3ZqSZlSw4SJedj_Jc0t55RsHc8Ev7Di1NPA_RPunwcg558pPvpeCERMEvXYAEG5udtMImOD3RapkoH1IuplTzgZ1ZYWfn_Ug6XEtc9iBvrkCMHOmUdRY_SFwnn-0pqB3-DzLAoMmALWMax-WGY1IwGASn9TgkB5FbqNkdlL_l6Q5nstSByqRpDXNXCec74heNiTuv3yl2tMxphkKyqrXl7JxH29A7UdKI8UiTp4WbnH9v_5dou1_p3fD-qauoWWk70uW4juvpJRS-RICGejsnndCF8K2bsMN2PU3qOMY3syA.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3948": {
+      "id": "zaihua_news/3948",
+      "title": "Second-hand platforms report sellers’ income to tax authorities; lawyer says reporting is not the same as actual tax payment",
+      "paragraphs": [
+        "On December 1, multiple netizens said they found on the Individual Income Tax App sales-of-goods income reported by second-hand platforms such as Xianyu and Qiandao. Some netizens posted that the income reported by the platforms from January to September totaled 3,980.37 yuan, and worried that selling idle items would require paying tax. The platforms report quarterly in accordance with the June 2025 Regulations on the Reporting of Tax-Related Information by Internet Platform Enterprises and State Taxation Administration Announcement No. 15 of 2025. A lawyer said that reporting is the foundation of tax administration and does not create a new substantive tax liability; whether tax is due is still judged according to the actual nature of the transaction.",
+        "Tencent News"
+      ],
+      "published": "2026-12-03T08:05:28+00:00",
+      "link": "https://t.me/zaihua_news/3948",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn5.telesco.pe/file/duWqF01cRaZV0zxIHKgVPmookYm6ys3rFF1H1F-QE92QpIYstHETkliYdD_n1YB8ojbS0GBmXA8KOu8q0xFLacdqF7Qvd5putumzHFWajrbUqnuJ2tJ99SvSp_FeG40RoVoJ2g68wUgDZ2v54GxGArtbtalGF4VCfmN_ffCpUk41jhU-o8cPuk_gnPoLxfZb_Ddp75M5fvzdOYEJx2QPdHY9pF_yalLs-VBXILm5mcXAljVglcbOQbD605JZYyZk78tiHnQ9cZEY_oZmPaK1HlenT3Kgn6DJkqkUZHqeXsajPz35wciY5ZTeLk_3hOIBHrbkO81FYwHXa-uyZLsUOQ.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3949": {
+      "id": "zaihua_news/3949",
+      "title": "Claude and Google's $200 AI subscriptions both have equivalent API value exceeding $10,000",
+      "paragraphs": [
+        "According to SemiAnalysis estimates, at official API list prices, the monthly quota for the $200-per-month Claude Ultra when using Opus 5.5 is worth $11,726, 58.6 times the monthly fee; Google AI Ultra (20x) when using Gemini 4 Neon is worth $10,436, 52.2 times the monthly fee. At the same price point, ChatGPT Pro 200 when using GPT-6.2 Sol is worth $4,484, 22.4 times the monthly fee.",
+        "The high multiples apply only to each company's main model; after switching to top-tier flagship models, the quota shrinks significantly. Claude Ultra drops to $2,460 on Fable 5.2, and Google AI Ultra (20x) drops to $3,477 on Gemini 4 Carbon. In addition, on November 26 OpenAI fixed a billing loophole that undercharged usage, causing ChatGPT Pro's equivalent value on GPT-6.2 to shrink by 25% to 44%.",
+        "SemiAnalysis"
+      ],
+      "published": "2026-12-03T08:35:25+00:00",
+      "link": "https://t.me/zaihua_news/3949",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/gBWsW-CXA8gJLaa_XM2SNLZI17GeEVGGUWpdNXhDDByxQJ2aC79bYWPpr-QtjlIWu7LH3Q3gQo5NW0rYbkT_l3_IgRrt0kMFa_FLy5lJxiUSeLRUNoouJcYJ9I_Dtu4OM9dW00LIj5gqh-bN4iKf6uuhInqw0r38jkcCrvx5pJeBUGVRf4daJqSOoFyKBtrocv7KyHspoz3_vAXAViFlOqMmZdf7b5dyvpuREWD3uLY2BLaUal0iD4YWvNd-Tt9d2sfHb4Zu4Ew7g8DjuPbC6yLpkZy4MZSE_MsXmgDNxAeSqFGdhr1c85qyMLkgsGlh3Veo8FDVRyTzPr8EDHHTjQ.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/3950": {
+      "id": "zaihua_news/3950",
+      "title": "Korean government says “AI for All” reaches 90% of the performance of overseas paid services; independent evaluation shows the highest score of Korean companies’ models differs from Claude Fable 5.2 by up to 58 points",
+      "paragraphs": [
+        "The Korean government says that the public AI service “AI for All,” to be released on December 15, has reached 90% of the performance of overseas paid AI services. But Artificial Analysis’s evaluation as of December 2 shows that the intelligence index of major Korean AI models is only 8 to 14 points, while Anthropic’s Claude Fable 5.2 is 66 points, a gap of up to 58 points. The service is developed by three consortia led by SK Telecom, Kakao, and KT, and requires at least 50% use of domestic foundation models.",
+        "The Elec Inc.",
+        "👍Group member top comment: Can it beat Doubao?"
+      ],
+      "published": "2026-12-03T09:27:24+00:00",
+      "link": "https://t.me/zaihua_news/3950",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/TMpO_c2KXLL6-EwyD46bOkyjrj17RA7XvJ1UTFQwqWgx6rS5W2HRgWNdE61-tGVjza69ooM5NE1dyYj88cLhZR6lTLVGdP1aL3xQVpBgPVbXhgV9ztWsyvCNVG40BfNTgYoRHP7k4_CrOm-EsKAX8bjUjxDkOmMxD3pn4RIi-MQvkpQOT_eQvar43vU9ZsqXC0z_p7_NOohxClVjQ4pHxJh-ZdE_A2Ib-jk4UV_KVGQyV0ZmMLINzyBe82LzSD06Ve9FGtDZsGT4PfawJ_Rlo4ece699bzJaUBibqCe7rAXUVWwRkIkh4caoRujUuLL_MUtkEhU8_JY-1hpRmYKAvg.jpg"
         },
         {
           "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/qT6wI7Fbb19gMJCD9gSfwfALSQYv9FCKS8aHGPq1GOH9tjfI-lz5DKozrBm7ecB1rlqbqdCIjuWyRG0wxEmZsdoqYyAHP38YRSC-kYYGZgOacMDAHam4xvqjvfYrDUlLrE_hltKWmRxGPJhGa6k5W6ztxx9kSyFoe9scV_r9F4BViu_k44jljx_rL3e87uJwVTITLWQDoQNbUSw5UMvEzUJzgOxXbLf04MZWMcTomJDyPU6n1FqIb9i-NTUBPkwoFiuVOVfxmHx9Ws8-j9H0WUXxZFt0dmTk7WIzoU_CdutWvg_mVsDJpRxF9L2DoeAzR1ynOS1IPD7TVklS8D51vg.jpg"
+          "url": "https://cdn1.telesco.pe/file/pacNwepqKDXMRrZl8iNwqStW752S3yR37wVahNmo-iKaQAV_sSpNb3byhtqtW8F8XneM_PbFpUJd9dBMvPEGu1UzhD4jTES2tsXZjFANDzpYoeYtkmnf4X7Mz7X90VnJjM7lr1OyblSZ6v0NxngHW0Yn6ZXdKC4Pwod7FbdoRnUUuyxgzYNBJsMavdUPM24fmusMJFhjHM-H4qIffvNPnKUjutfaku0TjxGpyKQfF4hG0l4e0eHLDp29eh-Igy0RPvXJRfHOl7XnFMCyIWxo7Q2u73SX0mLt68OshhSiqs5EDbAlK1hM5ZkjxRvgYSsNWIIJh3EgPHxR1Uw92x62tQ.jpg"
         }
       ],
       "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3914": {
-      "id": "zaihua_news/3914",
-      "title": "Amazon releases open-weight model Ergo, seen as a US alternative to Chinese models",
-      "paragraphs": [
-        "Amazon released its first self-developed open-weight model Ergo on December 1 at re:Invent. Multiple media outlets said that as the US side considers restricting Chinese models, this is a US-based alternative option.",
-        "Ergo has 1.1 trillion total parameters, uses a MoE architecture, activates 55 billion parameters per token, is now available on Amazon Bedrock, and costs $1 per million input tokens and $3 per million output tokens. Amazon said its benchmark scores rank first or second among open-weight models, second only to Moonshot AI's Kimi, and still behind the closed-source models of OpenAI and Anthropic; the cost of running code is only one-tenth that of Claude Opus 5.5 and 10% lower than Kimi K3.1 Pro.",
-        "AWS"
-      ],
-      "published": "2026-12-02T02:00:51+00:00",
-      "link": "https://t.me/zaihua_news/3914",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/F0agso5gd8IINhETiW-d1n-wpbu3nAuDIW8Xqx3mRkxKTNd7toqLYPvXc9JaqHq5jrOQe9HhGJy9wx-atBsOVWHeLZSf343LnPUevq8I89Ez944BFL7UU5b1CHnY9XrqgzPD0VaT-a4oATweBagriiXwhxps2qvaqW-u3hqJT5a3e_5PNmroW7ELbevCSSrVSaE1XRJXsgiR5w5tb34u_t6-NtyS8kMBDzYHYJHP4F4kJbtJw2fJQjW-haFJKCDFgZNo0fgG0NFSeekaxQm0O2XLay_kLXfzMwDZoGkm4a8C6b7cHNywRGwSozCakxM1BmgjdJXHqep3nITC8keUcQ.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3915": {
-      "id": "zaihua_news/3915",
-      "title": "🤖 OpenAI unveils cybersecurity model GPT-6.2 Cyber, saying the new model has stronger security capabilities and higher Token usage efficiency",
-      "paragraphs": [
-        "On December 2, OpenAI announced the cybersecurity model GPT-6.2 Cyber, saying the new model has stronger cybersecurity capabilities and higher Token usage efficiency. Eligible customers will be able to use the model in advance via OpenAI API, Codex, and Amazon Bedrock.",
-        "As part of expanding cooperation with AWS, OpenAI will provide AWS cloud service credits totaling up to $25 million for cybersecurity projects in critical service industries.",
-        "OpenAI",
-        "Editor: As of press time, GPT has still not reset on schedule as promisedRelated news"
-      ],
-      "published": "2026-12-02T02:11:22+00:00",
-      "link": "https://t.me/zaihua_news/3915",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3916": {
-      "id": "zaihua_news/3916",
-      "title": "Kling AI partners with Dolby to introduce Dolby Vision into an AI video generation platform for the first time",
-      "paragraphs": [
-        "On the evening of December 1, Kling AI announced a collaboration with Dolby, becoming the first worldwide to introduce Dolby Vision into AI video generation workflows. Currently, users in overseas regions can generate Dolby Vision videos through Kling 4.0, delivering brighter highlights, deeper shadows, richer colors, and more vivid image details.",
-        "36kr"
-      ],
-      "published": "2026-12-02T02:49:26+00:00",
-      "link": "https://t.me/zaihua_news/3916",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3917": {
-      "id": "zaihua_news/3917",
-      "title": "France is expected to charge prisoners a detention fee of 5 euros per day",
-      "paragraphs": [
-        "The conservative-dominated French Senate recently voted in favor of a budget amendment during debates on the 2027 budget, requiring prisoners to pay a fee of 5 euros per day. The measure will take effect only after the final version of the public budget bill containing this provision is passed. The budget amendment was proposed by senators from the right-wing Republican Party and passed by vote. The measure requires all prisoners whose sentences have been determined to pay a fixed detention fee of 5 euros per day.",
-        "Jiemian News"
-      ],
-      "published": "2026-12-02T03:31:19+00:00",
-      "link": "https://t.me/zaihua_news/3917",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3918": {
-      "id": "zaihua_news/3918",
-      "title": "🤖 Tibo said that today's GPT reset rollout has been fully completed, and that it will be “reset” again tomorrow. On",
-      "paragraphs": [
-        "🤖 Tibo 12 月 2 日在 X, he said that the rollout of an adjustment caused the GPT reset to take longer than expected, but it has now been fully completed. He said that it will be “reset” again tomorrow and that only a deadline before the end of the day will be given, without announcing a specific time.",
-        "Tibo"
-      ],
-      "published": "2026-12-02T04:50:54+00:00",
-      "link": "https://t.me/zaihua_news/3918",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/pIJczLe4mJohCNqReLw3cQlo9JY7P2iyCet0jvDMBO2lCiKR30dbJNrXObnuhy7eL6Og8O5aYfviEDltCR-9dAiwj905p8IfjhTmZsvQdPvJ8iHHCKFoWtoJZ9YW6ZE7ymKk1KiRaDETO2vwkhU-SZlai-g-sehES7O0ei24KozU3fBXSmjnPKw_qvLFJm-rQ7Fiq2NE9LI7rnB8TqrV0OsB4mADtzz7KWHNY4ZpegkXUGegTYZVg5z3gxMg1wpoI4pK8e3T-eQfPJGRcuJIiKdb6qA_Xka56sNbeWrdaq_guHWur4SCROxWrn7rqltFMWy1Jg_Ne0uOsxDF7x32lw.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3919": {
-      "id": "zaihua_news/3919",
-      "title": "👁️ Tencent plans to cut up to half of its Nvidia budget; Alibaba and ByteDance simultaneously increase domestic computing power",
-      "paragraphs": [
-        "As the United States tightens restrictions on leasing high-end computing power for overseas data centers, Tencent, Alibaba and ByteDance are shifting part of their 2027 budgets for Nvidia chips and computing power to domestic chips. Tencent originally planned to spend at least RMB 30 billion next year to purchase Nvidia chips, and now plans to redirect up to half of that budget to domestic sources; Alibaba and ByteDance, which have larger Nvidia budgets, are also advancing the shift in parallel.",
-        "Tencent plans to increase procurement from Huawei and Enflame Technology; Alibaba is increasing its use of self-developed Pingtouge chips; ByteDance, while ramping up self-development, continues to purchase Huawei and Cambricon chips. Constrained by tighter advanced-process foundry capacity and limits on domestic capacity expansion, domestic production capacity will still struggle to meet demand in the short term. Tencent's total spending next year is expected to decline, and Alibaba may also lower its long-term target of 20 gigawatts of data centers.",
-        "Reuters"
-      ],
-      "published": "2026-12-02T05:34:55+00:00",
-      "link": "https://t.me/zaihua_news/3919",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3920": {
-      "id": "zaihua_news/3920",
-      "title": "Republicans on the U.S. House Foreign Affairs Committee release five points from the closed-door questioning of 黄仁勋",
-      "paragraphs": [
-        "On December 1 local time, Republicans on the U.S. House Foreign Affairs Committee released five key points from the closed-door questioning of Nvidia CEO 黄仁勋. 黄仁勋 said:",
-        "- Does not recall the chip sales volume to Megaspeed or the reason supply was stopped\n- Does not remember whether he disclosed an extramarital affair as required by security clearance requirements\n- Is not familiar with the military uses of chips, and such judgments are left to the U.S. government\n- Has seen reports of AI chip smuggling and does not deny that smuggling exists\n- Export compliance and customer due diligence are handled by General Counsel Teter",
-        "Teter is scheduled to be questioned on December 2.",
-        "Republican Foreign Affairs Committee"
-      ],
-      "published": "2026-12-02T06:00:56+00:00",
-      "link": "https://t.me/zaihua_news/3920",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn5.telesco.pe/file/s4z7SnreIwb5DS9_1HI0Wqi2WZO5l23zwGoDoBo4_US6tO4BgMqhuEUk1PAfrhEmNNzaKkmkE4WXB7MQzmGzvfXkl1mjISyavF90DFRLobfeC0V2WHf6b6_FmXSwJ12B16ldzoTRuGXohRaVQVWxvvmRVvO-CzoVfHiiouhu3HUf0JzVKZWM3rLJDzgHehFAhpLi-aHiVO6yw-Xr75JNZScPVXvM8SWj6oH_kJU7C-Rm930K_A-3RYRuq7r9hZThjeEDaHFZvLOSB5W_zLUosbcI5o0mGn5bduP-41vIjrEmnawPA-fuQ5kws2WqWldGRkDJL86_tP5v46_lbOwiUw.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3921": {
-      "id": "zaihua_news/3921",
-      "title": "Zhipu launches the GLM-5.4 API, priced the same as GLM-5.3",
-      "paragraphs": [
-        "On December 2, Zhipu announced that the GLM-5.4 API is now live. Developers can call it through the Z.ai API platform or partner channels, at the same price as GLM-5.3. Zhipu said that GLM-5.4 adopts the Loop Transformer architecture and has improved model performance.",
-        "Z.ai"
-      ],
-      "published": "2026-12-02T06:45:50+00:00",
-      "link": "https://t.me/zaihua_news/3921",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/VnDJFUXQLvhXThM8TPahbLuirc4RZ4qWY3VR_b6cbzsLiqSWNX1uVXkqupL6rw8J8yYZJzmMJV8eldMSU1EtJODSFJFPHU-0LzHqgBwQqamPkzO7xsnYb72rmkHqdDkxBdF0ECBcfJuz7JVk6WtI0BcWLACOyjdEuFXQyLHOyDhNc05EyW_wAq8Jxtpg8WSw-GDhtBMOtl9W4osIzFK8kTSqP6YHwVQeQKeEU70HJyLiVPGhNpplPJ7-TvVEfUlw1tS2CUeozncD6ZWRPOZplmuxSztG8aYA0cIHb5GgoGe_fK67jVif2JsUM5yRU1mh70CJ4mR3yZ0wVE76w-dpLg.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3922": {
-      "id": "zaihua_news/3922",
-      "title": "Microsoft says that a nearly one-day Outlook outage in November may cause nearly $500 million in revenue loss",
-      "paragraphs": [
-        "Microsoft Commercial Business CEO 阿尔托夫 said on December 1 that the nearly one-day Outlook service outage in November is expected to drag down the year-over-year growth rate of Microsoft 365 commercial cloud revenue by 1 to 2 percentage points. CNBC reported that the loss could be nearly $500 million, and Microsoft shares fell 2% that day.",
-        "阿尔托夫 said that users in Europe and Asia were more severely affected, and that Microsoft will bear the corresponding costs in accordance with service-level agreements.",
-        "CNBC"
-      ],
-      "published": "2026-12-02T07:30:52+00:00",
-      "link": "https://t.me/zaihua_news/3922",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-02T08:04:36.385512+00:00",
+      "first_seen_at": "2026-12-03T10:10:38.184736+00:00",
       "media_next_index": 0,
       "text_next_index": 0
     }
@@ -1523,6 +1556,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 3922,
+  "last_seen_post_id": 3950,
   "mode": "gemini_batch_v2"
 }
