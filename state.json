@@ -1152,47 +1152,11 @@
     "zaihua_news/3975",
     "zaihua_news/3976",
     "zaihua_news/3977",
-    "zaihua_news/3978"
+    "zaihua_news/3978",
+    "zaihua_news/3979",
+    "zaihua_news/3980"
   ],
-  "pending": {
-    "zaihua_news/3979": {
-      "id": "zaihua_news/3979",
-      "title": "Gates says Anthropic, OpenAI, and Musk's AI company wield \"unprecedented\" power and calls for government restraint",
-      "paragraphs": [
-        "In a December 3 interview published by The Economist, Bill Gates said that the leaders of Anthropic, OpenAI, and Musk's AI company wield \"unprecedented\" power and should be constrained by the government. He said companies can no longer regulate AI themselves and called on Congress to \"be prepared and become more knowledgeable.\"",
-        "Gates said he is most concerned about the impacts on cybersecurity, biosecurity, and employment, but also believes AI is expected to help drive global child mortality toward zero.",
-        "Forbes"
-      ],
-      "published": "2026-12-04T12:19:37+00:00",
-      "link": "https://t.me/zaihua_news/3979",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-04T16:02:06.612773+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/3980": {
-      "id": "zaihua_news/3980",
-      "title": "China Railway Group issues new rules: high-speed rail business class to be charged at a minimum of 100 km",
-      "paragraphs": [
-        "China Railway Group has issued new pricing rules for EMU trains. Starting December 28, the minimum chargeable distance for high-speed rail business class will be adjusted to 100 km; journeys under 100 km will be charged as 100 km. For example, the G71 business class ticket for the Beijing–Beijing South section was priced at 30 yuan on December 19 and will be 200 yuan on January 1, 2027.",
-        "This means the “short-distance business-class meal freeloading” previously circulating online will soon become history. The matter has sparked heated discussion. Some believe the new rule helps curb short-distance passengers “mooching meals” and occupying resources, while others lament that the channel for experiencing business class at a low price has disappeared.",
-        "Guangming Daily"
-      ],
-      "published": "2026-12-04T13:21:51+00:00",
-      "link": "https://t.me/zaihua_news/3980",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/Ii6oNfUQVOypu-EiQ4VFJgXjmdi4cZvzioVMpeV-VNlyk4StbeWeRP5a20Xq4NDiUFsQURFFgPwlBzwRZpX9Xtduk2cMRRXhJy3GKQTJRsauHwSOSwQ6U5d7oDR4LLDCQPGPTeSHcQV5RGyta2Zg4XsnQlamV_8vOnY1kiQrW-phFBwvYBu7UE77gsGpp_0bONFOkiI20ohzIP7-psbm-GYsl4nhwNI-Vwgx4zg04YJxK8BZfy7ko77zg5Fb6X2Wuw9I3LCUn4S9h3yQ9cHMwiIbEyO6CUfOkmh5_HhhE2HCBt05xczq6b2JD5z2_HmGFuYwB3dQHBB3mbfwGk55Qw.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-04T16:02:06.612773+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    }
-  },
+  "pending": {},
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
