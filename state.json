@@ -1186,7 +1186,110 @@
     "zaihua_news/4012",
     "zaihua_news/4013"
   ],
-  "pending": {},
+  "pending": {
+    "zaihua_news/4014": {
+      "id": "zaihua_news/4014",
+      "title": "Shared power banks can be borrowed and returned across Guangdong, Hong Kong, and Macao: \"Shared Power Bank Service Specifications\" included in \"Greater Bay Area Standards\" list",
+      "paragraphs": [
+        "The Guangzhou Consumer Council said on December 5 that the \"Shared Power Bank Service Specifications,\" jointly supported by 15 consumer organizations in Guangdong, Hong Kong, and Macao, was included in the \"Greater Bay Area Standards\" list that day. At present, five brands have piloted cross-region borrowing and returning across Guangdong, Hong Kong, and Macao, with more than 10,000 interconnected devices.",
+        "The standard covers Hong Kong, Macao, and 12 cities in Guangdong Province (Guangzhou, Shenzhen, Foshan, Zhuhai, Dongguan, Zhongshan, Jiangmen, Zhaoqing, Maoming, Zhanjiang, Shantou, and Shanwei); 10 leading enterprises have begun alignment, and more than 1.08 million existing cabinet machines are undergoing standardized upgrades. The standard also regulates capped charges, cross-border settlement, and cross-regional consumer rights protection.",
+        "The Paper | Lianhe Zaobao"
+      ],
+      "published": "2026-12-06T11:45:13+00:00",
+      "link": "https://t.me/zaihua_news/4014",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4015": {
+      "id": "zaihua_news/4015",
+      "title": "Yan Junjie: MiniMax M4 may be the best model in China, but its internal score is only 50 points",
+      "paragraphs": [
+        "At the 2026 MiniMax Partner Day, founder Yan Junjie said that the newly released M4 large model \"should be the best model in China right now,\" but its internal score has only reached 50 points, leaving room for improvement.",
+        "Over the past year, MiniMax has built AI-native infrastructure such as clusters, sandbox systems, and storage systems to train the largest-scale models under limited computing power conditions in China. In response to the lack of HBM, its design aims to rely as little on HBM as possible, therefore inventing the sparse attention mechanism MSA , and moving KV computation to SSD; the company has also achieved heterogeneous computing, allowing different expert models to run on different computing power.",
+        "STAR Market Daily"
+      ],
+      "published": "2026-12-06T12:32:28+00:00",
+      "link": "https://t.me/zaihua_news/4015",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4016": {
+      "id": "zaihua_news/4016",
+      "title": "SK Hynix will suspend production of 24 GB LPDDR5X next year, and smartphone manufacturers will shift to 12 GB to 16 GB specifications.",
+      "paragraphs": [
+        "SK Hynix has decided to suspend production next year of its 24 GB LPDDR5X mobile memory, which it was the first in the world to mass-produce in 2023. Affected by the continued rise in DRAM prices, smartphone manufacturers' memory procurement costs have risen sharply, and they have generally abandoned launching high-priced 24 GB memory models, shifting instead to mainstream 12 GB to 16 GB configurations.",
+        "SK Hynix said that mobile 24 GB packaged products will be supplied flexibly according to customer demand, and mass production can resume at any time as long as customers place orders. However, industry analysis believes that the current memory price increases have severely squeezed smartphone manufacturers' profit margins, making it difficult to restart large-scale mass production of this specification in the short term.",
+        "Daily Economic News"
+      ],
+      "published": "2026-12-06T13:17:50+00:00",
+      "link": "https://t.me/zaihua_news/4016",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4018": {
+      "id": "zaihua_news/4018",
+      "title": "Mercedes-Benz and labor reach preliminary agreement: all German plants retained, employees to work 2.5 extra hours per week unpaid",
+      "paragraphs": [
+        "Mercedes-Benz and labor representatives reached a preliminary agreement to retain all German plants, while employees give up the 35-hour workweek, working 2.5 extra hours per week with no pay increase.",
+        "The two sides said in a joint statement that Mercedes will invest more than €7 billion (about $7.6 billion) in German vehicle assembly and components plants. The agreement ends a long stalemate between the two sides over the prospects for domestic production in Germany.",
+        "Mercedes-benz",
+        "Industry background: German auto manufacturing model under pressure\nOver the past decades, German automakers represented by Mercedes-Benz and Volkswagen have long relied on a business model of \"high-cost manufacturing in Germany, premium sales globally, and huge profits from the Chinese market feeding back\" to maintain the world's highest worker wages and a 35-hour workweek. However, entering 2026, this traditional formula has completely failed:",
+        "・External profit contraction: The global electrification transition has entered deep waters, the technical moat of traditional internal combustion engines is gradually dissolving, and Mercedes-Benz's sales and profits in China have declined significantly under the impact of domestic new-energy brands, losing its most core \"cash cow.\"",
+        "・High internal costs: Germany has long faced high energy prices, heavy taxes, and cumbersome administrative regulation, and its hourly labor cost is several times that of low-cost manufacturing bases such as Eastern Europe.",
+        "Under this double squeeze, the entire German auto industry is experiencing its most severe employment shrinkage and capacity outflow crisis since 2005—Volkswagen was forced to launch unprecedented layoff and plant closure negotiations, leading supply-chain giants such as Bosch and ZF have successively carried out large-scale layoffs, and Mercedes-Benz has warned since summer 2026 that domestic manufacturing is losing competitiveness and froze new investment in Germany in November.",
+        "Critical point of the game: the \"soft landing\" considerations behind the agreement",
+        "In fact, before this compromise, Mercedes-Benz management had once put the closure of two German plants on the table, and the labor-management confrontation had approached a critical point. If the two sides had failed to reach an agreement, the entire industrial chain would have fallen into a severe \"lose-lose\" hard landing: Mercedes-Benz would not only have to implement plant closures, launch large-scale layoffs, and pay high severance costs, but also accelerate the relocation of its next-generation pure electric platform and core capacity to low-cost regions such as Eastern Europe; at the same time, the union would launch warning strikes across Germany, causing production lines to halt, thousands of high-paid industrial workers would directly face unemployment, and further trigger a domino effect of bankruptcies and layoffs in the domestic supply chain, exacerbating the \"hollowing out\" crisis of German manufacturing. This agreement is equivalent to using workers' short-term concessions on working hours and allowances to buy a valuable five-year transition buffer period for Germany's high-cost manufacturing base."
+      ],
+      "published": "2026-12-06T13:47:45+00:00",
+      "link": "https://t.me/zaihua_news/4018",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4019": {
+      "id": "zaihua_news/4019",
+      "title": "South Korea’s Ministry of Education invests 19.96 billion won to support university students’ free use of AI subscriptions",
+      "paragraphs": [
+        "South Korea’s Ministry of Education said on December 6 that it has allocated a budget of 19.96 billion won for the “University Students’ AI Joint Subscription Support Project.” Starting in the new semester in March 2027, university students will be able to use paid generative AI services without paying out of pocket.",
+        "The government and universities will share the costs, and multiple universities will form a consortium to sign contracts jointly in order to lower prices. Eligible recipients are undergraduate and master’s and doctoral students; distance universities and others are excluded. 167 universities intend to participate; they will apply in December and negotiate and sign contracts with AI service providers in January and February 2027.",
+        "Newsis"
+      ],
+      "published": "2026-12-06T14:20:42+00:00",
+      "link": "https://t.me/zaihua_news/4019",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4020": {
+      "id": "zaihua_news/4020",
+      "title": "👁️ US Attorney General reiterates that Nvidia and Jensen Huang are not involved in any crime and are assisting the export control investigation",
+      "paragraphs": [
+        "​On December 6, US Attorney General Todd Blanche said on ABC News that the Department of Justice currently has no evidence indicating that Nvidia or CEO Jensen Huang committed any criminal act.",
+        "Blanche pointed out that the Department of Justice is conducting multiple investigations into companies suspected of violating US export control laws, but Nvidia has been providing assistance in the relevant investigations. Previously, Trump also said that after a thorough investigation the Department of Justice had determined that Jensen Huang was not guilty, and Blanche said he completely agreed with this.",
+        "ABC News"
+      ],
+      "published": "2026-12-06T15:36:46+00:00",
+      "link": "https://t.me/zaihua_news/4020",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    }
+  },
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
@@ -1408,6 +1511,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4013,
+  "last_seen_post_id": 4020,
   "mode": "gemini_batch_v2"
 }
