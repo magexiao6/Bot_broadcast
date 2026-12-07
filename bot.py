@@ -19,7 +19,7 @@ BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
 MODE = "gemini_batch_v2"
-BATCH_SIZE = 5
+BATCH_SIZE = 3
 MAX_HISTORY_PAGES = int(os.getenv("MAX_HISTORY_PAGES", "25"))
 MAX_BATCHES_PER_RUN = int(os.getenv("MAX_BATCHES_PER_RUN", "12"))
 MAX_SEND_PER_RUN = int(os.getenv("MAX_SEND_PER_RUN", "60"))
