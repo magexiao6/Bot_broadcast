@@ -1455,6 +1455,102 @@
       "first_seen_at": "2026-12-07T10:14:01.690762+00:00",
       "media_next_index": 0,
       "text_next_index": 0
+    },
+    "zaihua_news/4033": {
+      "id": "zaihua_news/4033",
+      "title": "✈️The official website of Telegram has launched an account recovery page for users whose accounts have been stolen or who have lost access to submit appeals",
+      "paragraphs": [
+        "Telegram has launched the telegram.org/restore page on its official website for users whose accounts have been accessed by others or who can no longer log in to submit appeals.",
+        "The page will ask users about their situation step by step and submit the appeal to the platform administrators. Telegram recommends that users fill it out using the device and network connection they normally use to log in to their account, so that it can be processed faster.",
+        "Telegram Info | Telegram"
+      ],
+      "published": "2026-12-07T10:24:41+00:00",
+      "link": "https://t.me/zaihua_news/4033",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-07T15:00:00.022978+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4035": {
+      "id": "zaihua_news/4035",
+      "title": "Researchers say Telegram has a remote code execution vulnerability, and playing a voice message is enough to control the device",
+      "paragraphs": [
+        "On December 7, Kirill Firsov, co-founder and CTO of security company FearsOff, and researcher h4x0r_dz disclosed that Telegram has a high-severity remote code execution (RCE) vulnerability. An attacker can send a specially crafted audio message; after the user clicks to play it, malicious code is executed, and device data can even be stolen. In a demonstration video, the macOS version of Telegram directly launched the system calculator after playing the audio, to verify code execution capability.",
+        "Researchers say the vulnerability affects iOS, Android, and desktop, and the Telegram security team has confirmed that a fix has been released. The vulnerability may be related to the open-source multimedia processing library FFmpeg, and an AI Agent was also used to assist vulnerability discovery during the research. At present, the specific cause of the vulnerability, the range of affected versions, and the CVE number have not yet been disclosed; users are advised to update to the latest version as soon as possible.",
+        "Kirill Firsov | The CyberSec Guru"
+      ],
+      "published": "2026-12-07T11:12:02+00:00",
+      "link": "https://t.me/zaihua_news/4035",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-07T15:00:00.022978+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4036": {
+      "id": "zaihua_news/4036",
+      "title": "Huya had illegal gains of 587.5 yuan confiscated and was fined 20,000 yuan for providing online performances containing content harmful to social morality",
+      "paragraphs": [
+        "The Guangzhou Municipal Culture, Radio, Television and Tourism Bureau recently imposed an administrative penalty on Guangzhou Huya Information Technology Co., Ltd., confiscating illegal gains of 587.5 yuan and imposing a fine of 20,000 yuan because the online performances it provided contained content harmful to social morality. The penalty decision was made on December 2, 2026, and did not disclose the streamer involved, the specific performance content, or when the violation occurred.",
+        "This is not the first time Huya has been penalized for this: in June 2022, the Guangzhou Panyu District Culture, Radio, Television, Tourism and Sports Bureau confiscated illegal gains of 913.5 yuan from the company and imposed a fine of 20,000 yuan for similar issues.",
+        "Jingchu Net"
+      ],
+      "published": "2026-12-07T11:56:44+00:00",
+      "link": "https://t.me/zaihua_news/4036",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-07T15:00:00.022978+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4037": {
+      "id": "zaihua_news/4037",
+      "title": "🚘 Tesla ends negotiations with  🚀SpaceX over a potential business combination",
+      "paragraphs": [
+        "Tesla filed a Form 8-K with the U.S. Securities and Exchange Commission on December 7, announcing that it had terminated negotiations with SpaceX regarding a potential business combination. The special committee established by the board for this purpose has been dissolved, and the advisers engaged by the committee have also ceased providing services.",
+        "The filing shows that the two companies had each established special committees to negotiate the specific terms of the potential merger, but were unable to reach agreement on multiple transaction terms, including valuation.",
+        "Cailian Press"
+      ],
+      "published": "2026-12-07T12:23:04+00:00",
+      "link": "https://t.me/zaihua_news/4037",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-07T15:00:00.022978+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4038": {
+      "id": "zaihua_news/4038",
+      "title": "X Removed from the China App Store",
+      "paragraphs": [
+        "Some users reported that the X app was removed from the China App Store; the reason is unknown, and it is not yet clear whether it will be relisted later.",
+        "App Store (CN | HK | US)",
+        "via group members"
+      ],
+      "published": "2026-12-07T12:55:06+00:00",
+      "link": "https://t.me/zaihua_news/4038",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-07T15:00:00.022978+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4039": {
+      "id": "zaihua_news/4039",
+      "title": "The Ministry of Education issued a notice on the employment of 2027 college graduates, requiring an expansion of master's degree enrollment",
+      "paragraphs": [
+        "The Ministry of Education recently issued the \"Notice on Doing a Good Job in the Employment of the 2027 Cohort of Regular Higher Education Graduates,\" requiring an expansion of master's degree enrollment and proper admissions for college-to-university transfer programs and second bachelor's degrees. Master's degree written exam scores will be released by the end of January, the college-to-university transfer exam will be completed by the end of April, and second bachelor's degree admissions will be completed by the end of July.",
+        "The notice also proposed increasing the deployment of artificial intelligence \"micro-majors\" and vocational ability training courses, and assessing the impact of artificial intelligence on the employment of graduates in different industries and academic disciplines/majors.",
+        "The Beijing News"
+      ],
+      "published": "2026-12-07T14:09:09+00:00",
+      "link": "https://t.me/zaihua_news/4039",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-07T15:00:00.022978+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
     }
   },
   "alerts_sent": [
@@ -1678,6 +1774,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4032,
+  "last_seen_post_id": 4039,
   "mode": "gemini_batch_v2"
 }
