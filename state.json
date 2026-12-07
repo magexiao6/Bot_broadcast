@@ -1551,6 +1551,38 @@
       "first_seen_at": "2026-12-07T15:00:00.022978+00:00",
       "media_next_index": 0,
       "text_next_index": 0
+    },
+    "zaihua_news/4040": {
+      "id": "zaihua_news/4040",
+      "title": "Durov said the Telegram remote code execution vulnerability originated from FFmpeg, and the updated app is safe",
+      "paragraphs": [
+        "Telegram founder Durov said that the previously disclosed remote code execution vulnerability originated from FFmpeg and was fixed in version 8.1.2 this summer. The iOS and Android versions of Telegram switched to that version several months ago, and the updated app is safe.",
+        "The teleLakel channel said attackers could use it to execute arbitrary code when users play specially crafted voice messages. Durov said many audio and video apps such as Instagram and TikTok also use FFmpeg, and the problem is not unique to Telegram.",
+        "Telegram"
+      ],
+      "published": "2026-12-07T15:21:40+00:00",
+      "link": "https://t.me/zaihua_news/4040",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-07T16:29:34.568660+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4042": {
+      "id": "zaihua_news/4042",
+      "title": "Nearly 80% of tech workers say AI increases work stress, with most reporting heavier workloads",
+      "paragraphs": [
+        "Artificial intelligence is reshaping the pace of work in the U.S. tech industry, but it has not reduced employees’ burden as expected. A newly released report by TechEquity points out that among surveyed employed U.S. tech workers, as many as 78% said AI has increased work stress. Because companies have generally raised expectations for efficiency, 71% of respondents reported that project delivery cycles have been forced to shorten, and 59% felt that their actual workload had increased; at the same time, 76% of employed respondents worried that AI would undermine their job security.",
+        "The survey interviewed a total of 373 tech workers, about one-third of whom had already been laid off. Among those laid off, 47% believed that companies’ hype over the so-called prospects of AI contributed to the layoffs. On the job-seeking side, 81% of unemployed respondents said they had encountered AI screening or had their resumes automatically rejected by systems during the application process.",
+        "Theregister"
+      ],
+      "published": "2026-12-07T16:00:11+00:00",
+      "link": "https://t.me/zaihua_news/4042",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-07T16:29:34.568660+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
     }
   },
   "alerts_sent": [
@@ -1774,6 +1806,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4039,
+  "last_seen_post_id": 4042,
   "mode": "gemini_batch_v2"
 }
