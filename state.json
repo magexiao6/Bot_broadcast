@@ -1184,57 +1184,12 @@
     "zaihua_news/4010",
     "zaihua_news/4011",
     "zaihua_news/4012",
-    "zaihua_news/4013"
+    "zaihua_news/4013",
+    "zaihua_news/4014",
+    "zaihua_news/4015",
+    "zaihua_news/4016"
   ],
   "pending": {
-    "zaihua_news/4014": {
-      "id": "zaihua_news/4014",
-      "title": "Shared power banks can be borrowed and returned across Guangdong, Hong Kong, and Macao: \"Shared Power Bank Service Specifications\" included in \"Greater Bay Area Standards\" list",
-      "paragraphs": [
-        "The Guangzhou Consumer Council said on December 5 that the \"Shared Power Bank Service Specifications,\" jointly supported by 15 consumer organizations in Guangdong, Hong Kong, and Macao, was included in the \"Greater Bay Area Standards\" list that day. At present, five brands have piloted cross-region borrowing and returning across Guangdong, Hong Kong, and Macao, with more than 10,000 interconnected devices.",
-        "The standard covers Hong Kong, Macao, and 12 cities in Guangdong Province (Guangzhou, Shenzhen, Foshan, Zhuhai, Dongguan, Zhongshan, Jiangmen, Zhaoqing, Maoming, Zhanjiang, Shantou, and Shanwei); 10 leading enterprises have begun alignment, and more than 1.08 million existing cabinet machines are undergoing standardized upgrades. The standard also regulates capped charges, cross-border settlement, and cross-regional consumer rights protection.",
-        "The Paper | Lianhe Zaobao"
-      ],
-      "published": "2026-12-06T11:45:13+00:00",
-      "link": "https://t.me/zaihua_news/4014",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4015": {
-      "id": "zaihua_news/4015",
-      "title": "Yan Junjie: MiniMax M4 may be the best model in China, but its internal score is only 50 points",
-      "paragraphs": [
-        "At the 2026 MiniMax Partner Day, founder Yan Junjie said that the newly released M4 large model \"should be the best model in China right now,\" but its internal score has only reached 50 points, leaving room for improvement.",
-        "Over the past year, MiniMax has built AI-native infrastructure such as clusters, sandbox systems, and storage systems to train the largest-scale models under limited computing power conditions in China. In response to the lack of HBM, its design aims to rely as little on HBM as possible, therefore inventing the sparse attention mechanism MSA , and moving KV computation to SSD; the company has also achieved heterogeneous computing, allowing different expert models to run on different computing power.",
-        "STAR Market Daily"
-      ],
-      "published": "2026-12-06T12:32:28+00:00",
-      "link": "https://t.me/zaihua_news/4015",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4016": {
-      "id": "zaihua_news/4016",
-      "title": "SK Hynix will suspend production of 24 GB LPDDR5X next year, and smartphone manufacturers will shift to 12 GB to 16 GB specifications.",
-      "paragraphs": [
-        "SK Hynix has decided to suspend production next year of its 24 GB LPDDR5X mobile memory, which it was the first in the world to mass-produce in 2023. Affected by the continued rise in DRAM prices, smartphone manufacturers' memory procurement costs have risen sharply, and they have generally abandoned launching high-priced 24 GB memory models, shifting instead to mainstream 12 GB to 16 GB configurations.",
-        "SK Hynix said that mobile 24 GB packaged products will be supplied flexibly according to customer demand, and mass production can resume at any time as long as customers place orders. However, industry analysis believes that the current memory price increases have severely squeezed smartphone manufacturers' profit margins, making it difficult to restart large-scale mass production of this specification in the short term.",
-        "Daily Economic News"
-      ],
-      "published": "2026-12-06T13:17:50+00:00",
-      "link": "https://t.me/zaihua_news/4016",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
     "zaihua_news/4018": {
       "id": "zaihua_news/4018",
       "title": "Mercedes-Benz and labor reach preliminary agreement: all German plants retained, employees to work 2.5 extra hours per week unpaid",
