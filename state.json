@@ -1538,6 +1538,74 @@
       "first_seen_at": "2026-12-07T16:29:34.568660+00:00",
       "media_next_index": 0,
       "text_next_index": 0
+    },
+    "zaihua_news/4043": {
+      "id": "zaihua_news/4043",
+      "title": "GitHub launches Copilot Fusion model routing, saying its Max tier ranks first in programming at a lower cost",
+      "paragraphs": [
+        "GitHub announced that Copilot Fusion is officially available to all Copilot plans, automatically selecting a model for each task in three intensity tiers. GitHub says Fusion Max ranks first on the Artificial Analysis coding agent index, with a per-task cost about one-third that of Claude Code paired with Opus 5.5.",
+        "Fees are calculated at the standard rates of the model used, and paid plans are 30% off until the end of 2026.",
+        "The GitHub Blog"
+      ],
+      "published": "2026-12-08T00:23:33+00:00",
+      "link": "https://t.me/zaihua_news/4043",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/YgauVkJetsGThwfDISxgFDehNYl6bxpQSJvCG1OJqoBuJA1LkmWWhRgIJDLs5KprhOVJAO5OUYUW9hCqFz3OfqZZvUzy0gn4BjvnfBmShFlTmszktVPTA3w2kb8EaF_lGgOFdjUT_yNxCdi-Tgap3tcSxSgnlZEupHxK22KXxT0rEsZAMoOlukKXuJOgz8G3tivXK8DJI89h8XeBaNM2CQTo6uAKLL7MDYA0eMMi5tHydl_tRV0DcFSeL8pvABuAw8to-gHrbTTrilayWpjktm1xNtKmg0MYtQYFriVujFEZ3bzwRMEoXS7jclr9UvZKo8YdJqsOl49iy8htnb7Czg.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T02:34:34.414966+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4044": {
+      "id": "zaihua_news/4044",
+      "title": "Alibaba releases the video generation model HappyWan, which can generate up to 45 seconds of video in a single run",
+      "paragraphs": [
+        "Alibaba releases the new-generation video generation model HappyWan, which can generate up to 45 seconds of continuous video in a single run and supports up to 70 reference inputs. The integrator said these inputs include 50 images, 10 videos, and 10 audio clips. Video output supports 480P, 720P, and 1080P.",
+        "HappyWan"
+      ],
+      "published": "2026-12-08T01:12:05+00:00",
+      "link": "https://t.me/zaihua_news/4044",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T02:34:34.414966+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4045": {
+      "id": "zaihua_news/4045",
+      "title": "TeamViewer fixed a client remote code execution vulnerability chain, CVSS score 10.0",
+      "paragraphs": [
+        "TeamViewer announced on December 7 that it had fixed a vulnerability chain in the client that could allow remote code execution over the network, with a CVSS 3.1 score of 10.0; the fixed version for the desktop edition is 15.84.7. The company said there is currently no indication that the vulnerability has been exploited, and technical details will not be disclosed for now.",
+        "TeamViewer has added server-side protections; devices that have not been updated will only accept partners that have successfully connected previously. The company recommends that users who cannot update immediately first stop the relevant applications and services.",
+        "TeamViewer"
+      ],
+      "published": "2026-12-08T01:32:06+00:00",
+      "link": "https://t.me/zaihua_news/4045",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T02:34:34.414966+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4047": {
+      "id": "zaihua_news/4047",
+      "title": "NVIDIA, Microsoft, OpenAI, and Notion Form the “Agent Alliance” Alliance",
+      "paragraphs": [
+        "On December 7, NVIDIA, Microsoft, OpenAI, and Notion announced the formation of an industry alliance to promote cross-platform sharing of data and context among different AI agents. The alliance was initiated by Notion, which reached out to Microsoft, and NVIDIA and OpenAI subsequently joined. It aims to address the pain points of fragmented multi-step agent tools in enterprises and the need to repeatedly upload documents and instructions when switching.",
+        "The joint open letter stated that the alliance will start from existing specifications such as MCP, AGENTS.md, Agent Skills, and Agent Plugins, expand them, and fill standard gaps, while inviting other vendors to join or achieve compatibility through standard APIs. In addition, users’ internal states such as conversation history, long-term memory, and preferences will remain on the original platform and will not be forcibly shared.",
+        "Bloomberg | Interoperable Context | NVIDIA"
+      ],
+      "published": "2026-12-08T02:12:18+00:00",
+      "link": "https://t.me/zaihua_news/4047",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T02:34:34.414966+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
     }
   },
   "alerts_sent": [
@@ -1761,6 +1829,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4042,
+  "last_seen_post_id": 4047,
   "mode": "gemini_batch_v2"
 }
