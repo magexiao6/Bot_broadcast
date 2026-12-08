@@ -1606,6 +1606,200 @@
       "first_seen_at": "2026-12-08T02:34:34.414966+00:00",
       "media_next_index": 0,
       "text_next_index": 0
+    },
+    "zaihua_news/4048": {
+      "id": "zaihua_news/4048",
+      "title": "Apple explains the installment purchase rules: if an installment payment is overdue, the iPhone can be placed in restricted mode.",
+      "paragraphs": [
+        "An Apple support document says that iPhone 15 and newer models from participating dealers in South Africa can be purchased in installments via Managed Financing. The phone is enrolled in the lender's installment plan before setup and requires iOS 27.2 or later.",
+        "The document states that if an installment payment is overdue, the lender can place the phone in restricted mode, retaining only apps such as Phone, Messages, Settings, App Store, and Wallet; if the phone is erased before the contract ends, a six-digit one-time passcode provided by the lender must be entered to reactivate it.",
+        "Apple Support"
+      ],
+      "published": "2026-12-08T02:48:11+00:00",
+      "link": "https://t.me/zaihua_news/4048",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn4.telesco.pe/file/N_uOESDAa6y95rAljYY6v_VUYdejaythqB5L9MC-BZneb9q_6SpVXGQSPdAiZyGv-J2Eeeztq618aGC38bVnIn9cYCAWv4z3WtSgj1QS4VkXmtKMqycqoMBSnsUf_jf1QAitSwn6a6WHXZvpW5xo2i5wLPbG_jdhYr06Udi4ljp0BLDuJXwsiFK6EwFSmkZbYHg_NnEa9GPTwfvIjs6KTp_j1XQgRo7bTgW7I3pH12bNxj6x-h7jTL5u5AzhaCTn1A8uDbPWPpf33Iv8EEBz2X-OwjFQHClBn35cJvRoU-8xC5JZ7F8LRxisfXZsLO2NqxbqWrqVIq3tUy1W8tWDcw.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4049": {
+      "id": "zaihua_news/4049",
+      "title": "Reddit rolls out age prediction globally, automatically restricting users suspected of being under 18",
+      "paragraphs": [
+        "Reddit says it has enabled age prediction globally, automatically blocking mature content, public profiles, the follow feature, and chat access for users judged to be aged 13 to 17, and prohibiting disabling Safe Search. The prediction is based on account age, linked email, and posting, comment, and subscription records.",
+        "The United States and most countries are newly included this time; those misjudged can verify their age through app stores or by submitting identification and a selfie to Persona.",
+        "The Verge"
+      ],
+      "published": "2026-12-08T03:33:07+00:00",
+      "link": "https://t.me/zaihua_news/4049",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4050": {
+      "id": "zaihua_news/4050",
+      "title": "For security reasons, MiniMax has delayed making public the parameters of its latest model, and DeepSeek is also considering not disclosing",
+      "paragraphs": [
+        "It is rumored that MiniMax, for security reasons, has delayed making public the parameters of its latest model and is currently only opening some features to specific partners. DeepSeek is also considering not disclosing the parameters of its most advanced model.",
+        "Atum Li, head of AI security at MiniMax, said the company is worried that someone could use the model to crack encryption systems that protect internet security. At the end of last month, MiniMax said its internal model had cracked several encryption algorithms that had been submitted to the U.S. NIST for review; these algorithms were ultimately not adopted.",
+        "Lianhe Zaobao",
+        "🤩Group member: There is a large element of media fantasy."
+      ],
+      "published": "2026-12-08T04:18:14+00:00",
+      "link": "https://t.me/zaihua_news/4050",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4051": {
+      "id": "zaihua_news/4051",
+      "title": "Anthropic trial: social science researchers who used Claude Code started 14% more new projects, with no clear increase in paper output",
+      "paragraphs": [
+        "On December 7, Anthropic announced the results of a randomized controlled trial: starting in March this year, it provided two months of free Claude Code to 400 social science researchers who had not previously used coding agents. Six months later, these people had started 14% more new empirical projects than the control group, but the papers they submitted or made public did not increase significantly, and their paper quality scores were comparable to those of the control group. After the free period ended, 31% of participants paid for a Claude Max subscription, compared with 14% in the control group. The researchers said that data availability and writing are the main bottlenecks.",
+        "Anthropic"
+      ],
+      "published": "2026-12-08T05:08:06+00:00",
+      "link": "https://t.me/zaihua_news/4051",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/o8yllwBvf7gteUTCWlnFMDOljvIqa2hWCW0y_XlqAovabJ-x81WGE7ZfzlQ7-c-XXwzsqlkxrR9d6G8bCSUqHWn-mTusC3ncy96iTWkgV9xD9qFbKb-tz9pEzOn6d_MwzcevkYGm0SUXd35oRGCaiQ_JDHKANGTz-jTvss3Hp-vYR4EBoBXFwFQ67NkJCmCoO5rWAFdLfciTP5230EE9IrJIm1DOs7pMd7FaaFBCvy2pyjqeiChh2R9MhsPlc040G31bngd5lcfOzs_Of1cpXe-CS8ryRbJYMvoySzyPgrzooYRotwRFCoO3JOF8BEjOxYMKGGVk5xhPNANDZya01w.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4052": {
+      "id": "zaihua_news/4052",
+      "title": "UK to ban children under 16 from using major social media starting May 26 next year",
+      "paragraphs": [
+        "The UK government announced on December 7 that starting May 26, 2027, children under 16 will be banned from using major social media platforms such as YouTube, X, Facebook, Instagram, TikTok, and Snapchat, and non-compliant platforms can be fined up to 10% of their global turnover.",
+        "Ofcom will publish the final list of regulated platforms on May 7, 2027, and these platforms must adopt \"highly effective\" age-verification measures. Services such as instant messaging, online gaming, and music streaming are exempt.",
+        "GOV.UK"
+      ],
+      "published": "2026-12-08T05:43:43+00:00",
+      "link": "https://t.me/zaihua_news/4052",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4053": {
+      "id": "zaihua_news/4053",
+      "title": "Microsoft developed a local AI model based on Alibaba Qwen 3.5 that can operate Android apps",
+      "paragraphs": [
+        "Microsoft released a local AI model, Sico-GUI, on December 5 local time. It can take screenshots to recognize the interface and click, swipe, or enter text according to instructions, operating Android apps on behalf of users. The model comes in four specifications ranging from 800 million to 9 billion parameters, and was developed based on Alibaba Qwen 3.5 rather than its own Phi series.",
+        "In a test of 116 tasks on AndroidWorld, the largest model completed 61.5%, while the smallest completed only 29%. The four models are freely available for download on Hugging Face under the MIT license and require additional configuration to run on real devices.",
+        "IT Home"
+      ],
+      "published": "2026-12-08T06:05:59+00:00",
+      "link": "https://t.me/zaihua_news/4053",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4054": {
+      "id": "zaihua_news/4054",
+      "title": "Live-action short dramas hit a cold spell, and Hengdian turns \"being an actor\" into a tourist business",
+      "paragraphs": [
+        "Hengdian Film and Television City launched a short-drama experience program in August this year at 388 yuan per person, including director, cinematography, costumes/makeup/props, and post-production editing. During the National Day holiday, at the Ming-Qing Palace site alone, more than a hundred tourist short dramas were filmed every day, and related Xiaohongshu tags have exceeded 9.5 million views.",
+        "In contrast, the live-action short-drama market is cooling: in Hengdian casting notice groups, the price for a male lead has fallen from 2,000 to 20,000 yuan per day in the same period last year to 200 yuan; data from the National Radio and Television Administration shows that as of October, AI short dramas account for more than 94% of short dramas launched in China.",
+        "BBC"
+      ],
+      "published": "2026-12-08T06:31:46+00:00",
+      "link": "https://t.me/zaihua_news/4054",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn5.telesco.pe/file/KXvegsotR05lYzUkeWm1nY6G7XnEXhqJQXFkVzw5HxJO_MiV8MEtxgoC3TmebUtQXlsHO6AZ0sQuZJm-nJaKN3SjjeB7TXl2KYylWyMaE-DRCCcIBooipYz7eJ9OUoJWI6q3VwwnaC1NF3DVK2a32sIGYCD0nTkrwdtGRl8H6jA77NrvlsHgf8myLERzwET3DYYvpNhefMdIfLCtMcU2sy8bTekKfQQ7kaxOYPPxlOnpPMKhYf2zKJRJI2rVp5-fJbZOrsP8PlynGQggkno44yEpG3GyQZHq4peSeqxveYzLOruE4wJBDdcKY9vzeDaJnTV7i9858OvFQjhluqbGvQ.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4055": {
+      "id": "zaihua_news/4055",
+      "title": "Google's job postings appear to indicate that the company is developing advertising features for the Gemini app.",
+      "paragraphs": [
+        "The job postings show that Google DeepMind is hiring an engineering director to develop advertising for the standalone Gemini app and to match users with ads using the context of multiple messages in a chat.",
+        "After a reporter contacted Google, Google changed the job title from \"GeminiApp Ads\" to \"GeminiApp Monetization,\" while the description remained unchanged. A Google spokesperson declined to comment on these job postings.",
+        "Android Authority"
+      ],
+      "published": "2026-12-08T07:02:47+00:00",
+      "link": "https://t.me/zaihua_news/4055",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4056": {
+      "id": "zaihua_news/4056",
+      "title": "Sony's new patent chains AI models to achieve 16x resolution upscaling, helping PS6 reach 4K 120 fps",
+      "paragraphs": [
+        "A patent published by Sony in the US shows that its PSSR upscaling technology may introduce adaptive super-resolution, applying AI upscaling only to the parts of the image that players are likely to see, and can chain multiple AI models to achieve up to 16x upscaling, thereby helping PlayStation 6 more easily reach 4K 120 fps. The system selects models of different resolution levels according to the scene and available computing power; two 4x models chained together equal 16x. But note that patents do not necessarily become actual features.",
+        "Wccftech"
+      ],
+      "published": "2026-12-08T07:35:41+00:00",
+      "link": "https://t.me/zaihua_news/4056",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4057": {
+      "id": "zaihua_news/4057",
+      "title": "Tesla China insider denies rumor of selling part of Shanghai Gigafactory assets, says \"too fake\"",
+      "paragraphs": [
+        "A Tesla China insider denied the company's plan to sell part of the assets of the Shanghai Gigafactory, saying \"too fake.\" The rumor said the potential buyer is SAIC Motor; Tesla did not issue a formal statement, and SAIC Motor did not publicly respond.",
+        "Kuai Technology"
+      ],
+      "published": "2026-12-08T07:53:13+00:00",
+      "link": "https://t.me/zaihua_news/4057",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4058": {
+      "id": "zaihua_news/4058",
+      "title": "Renowned screenwriter Jun Maeda dies of pharyngeal cancer at just 51",
+      "paragraphs": [
+        "On December 8, Takahito Amagumo, president of Visual Arts, announced in an obituary: Jun Maeda, screenwriter and game creator for its Key brand, died of pharyngeal cancer on November 28. He was 52 by the traditional Japanese age-counting system and 51 by actual age.",
+        "Maeda's representative works include games such as Kanon and CLANNAD. On October 19 this year, he disclosed that he had pharyngeal cancer and had been recuperating since. The funeral has already been held privately by close relatives. The company declines condolences, condolence money, flowers, offerings, and interviews. A \"farewell gathering\" will be held at a later date; the time and place will be announced separately once decided.",
+        "Key Development Room | ORICON NEWS"
+      ],
+      "published": "2026-12-08T08:22:56+00:00",
+      "link": "https://t.me/zaihua_news/4058",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/FOzh1Tj2g4YlAaHSj3EG36lwlUpzZo579hVfiMZ7t-cYm2hJMoTFshhGm3SKO9m9Xkn20CibamC7rxhaX49xUIhmwJgbzYqOAeIz-ad3gVuYLruLvPAo09eo0BUTgU5AGu7GvcyFCbeArjX1vhDLid--uLnQFpxADrDJBuEjFfVb57WI8EfRhZXPllSBP1WkcKyeguk6zctdtCfUlYOXCrr3nknIM2LgmknzsLQHmyzu4XB6h1d9a0J59UBzM72d-dRe6Abvw06pg1ZxtWg5VP1sqpF70hR7m20NbwyjIDoiohScyuvrPIMlhwCU8aVY9zATL0QnUIEDEJdn3TsseQ.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-08T09:03:01.239311+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
     }
   },
   "alerts_sent": [
@@ -1829,6 +2023,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4047,
+  "last_seen_post_id": 4058,
   "mode": "gemini_batch_v2"
 }
