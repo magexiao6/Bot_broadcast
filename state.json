@@ -1187,95 +1187,14 @@
     "zaihua_news/4013",
     "zaihua_news/4014",
     "zaihua_news/4015",
-    "zaihua_news/4016"
+    "zaihua_news/4016",
+    "zaihua_news/4018",
+    "zaihua_news/4019",
+    "zaihua_news/4020",
+    "zaihua_news/4021",
+    "zaihua_news/4022"
   ],
   "pending": {
-    "zaihua_news/4018": {
-      "id": "zaihua_news/4018",
-      "title": "Mercedes-Benz and labor reach preliminary agreement: all German plants retained, employees to work 2.5 extra hours per week unpaid",
-      "paragraphs": [
-        "Mercedes-Benz and labor representatives reached a preliminary agreement to retain all German plants, while employees give up the 35-hour workweek, working 2.5 extra hours per week with no pay increase.",
-        "The two sides said in a joint statement that Mercedes will invest more than €7 billion (about $7.6 billion) in German vehicle assembly and components plants. The agreement ends a long stalemate between the two sides over the prospects for domestic production in Germany.",
-        "Mercedes-benz",
-        "Industry background: German auto manufacturing model under pressure\nOver the past decades, German automakers represented by Mercedes-Benz and Volkswagen have long relied on a business model of \"high-cost manufacturing in Germany, premium sales globally, and huge profits from the Chinese market feeding back\" to maintain the world's highest worker wages and a 35-hour workweek. However, entering 2026, this traditional formula has completely failed:",
-        "・External profit contraction: The global electrification transition has entered deep waters, the technical moat of traditional internal combustion engines is gradually dissolving, and Mercedes-Benz's sales and profits in China have declined significantly under the impact of domestic new-energy brands, losing its most core \"cash cow.\"",
-        "・High internal costs: Germany has long faced high energy prices, heavy taxes, and cumbersome administrative regulation, and its hourly labor cost is several times that of low-cost manufacturing bases such as Eastern Europe.",
-        "Under this double squeeze, the entire German auto industry is experiencing its most severe employment shrinkage and capacity outflow crisis since 2005—Volkswagen was forced to launch unprecedented layoff and plant closure negotiations, leading supply-chain giants such as Bosch and ZF have successively carried out large-scale layoffs, and Mercedes-Benz has warned since summer 2026 that domestic manufacturing is losing competitiveness and froze new investment in Germany in November.",
-        "Critical point of the game: the \"soft landing\" considerations behind the agreement",
-        "In fact, before this compromise, Mercedes-Benz management had once put the closure of two German plants on the table, and the labor-management confrontation had approached a critical point. If the two sides had failed to reach an agreement, the entire industrial chain would have fallen into a severe \"lose-lose\" hard landing: Mercedes-Benz would not only have to implement plant closures, launch large-scale layoffs, and pay high severance costs, but also accelerate the relocation of its next-generation pure electric platform and core capacity to low-cost regions such as Eastern Europe; at the same time, the union would launch warning strikes across Germany, causing production lines to halt, thousands of high-paid industrial workers would directly face unemployment, and further trigger a domino effect of bankruptcies and layoffs in the domestic supply chain, exacerbating the \"hollowing out\" crisis of German manufacturing. This agreement is equivalent to using workers' short-term concessions on working hours and allowances to buy a valuable five-year transition buffer period for Germany's high-cost manufacturing base."
-      ],
-      "published": "2026-12-06T13:47:45+00:00",
-      "link": "https://t.me/zaihua_news/4018",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4019": {
-      "id": "zaihua_news/4019",
-      "title": "South Korea’s Ministry of Education invests 19.96 billion won to support university students’ free use of AI subscriptions",
-      "paragraphs": [
-        "South Korea’s Ministry of Education said on December 6 that it has allocated a budget of 19.96 billion won for the “University Students’ AI Joint Subscription Support Project.” Starting in the new semester in March 2027, university students will be able to use paid generative AI services without paying out of pocket.",
-        "The government and universities will share the costs, and multiple universities will form a consortium to sign contracts jointly in order to lower prices. Eligible recipients are undergraduate and master’s and doctoral students; distance universities and others are excluded. 167 universities intend to participate; they will apply in December and negotiate and sign contracts with AI service providers in January and February 2027.",
-        "Newsis"
-      ],
-      "published": "2026-12-06T14:20:42+00:00",
-      "link": "https://t.me/zaihua_news/4019",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4020": {
-      "id": "zaihua_news/4020",
-      "title": "👁️ US Attorney General reiterates that Nvidia and Jensen Huang are not involved in any crime and are assisting the export control investigation",
-      "paragraphs": [
-        "​On December 6, US Attorney General Todd Blanche said on ABC News that the Department of Justice currently has no evidence indicating that Nvidia or CEO Jensen Huang committed any criminal act.",
-        "Blanche pointed out that the Department of Justice is conducting multiple investigations into companies suspected of violating US export control laws, but Nvidia has been providing assistance in the relevant investigations. Previously, Trump also said that after a thorough investigation the Department of Justice had determined that Jensen Huang was not guilty, and Blanche said he completely agreed with this.",
-        "ABC News"
-      ],
-      "published": "2026-12-06T15:36:46+00:00",
-      "link": "https://t.me/zaihua_news/4020",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-06T19:14:32.712090+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4021": {
-      "id": "zaihua_news/4021",
-      "title": "Google DeepMind open-sources Formal Papers, providing large-scale formal verification for papers",
-      "paragraphs": [
-        "Google DeepMind open-sources Formal Papers on GitHub, collecting formalized versions of mathematics and computer science papers autonomously generated by AI and checked by the Lean 4 kernel, across 43 repositories. The initial version includes Lean 4 formalization code for nearly 28,000 mathematics and computer science papers.",
-        "Among them, 1,109 papers are labeled as “key conclusions falsified”; DeepMind expects that there are errors among them, and theorem statements may deviate from the original papers.",
-        "GitHub | CellCog"
-      ],
-      "published": "2026-12-07T00:19:40+00:00",
-      "link": "https://t.me/zaihua_news/4021",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-07T01:17:42.972215+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4022": {
-      "id": "zaihua_news/4022",
-      "title": "The U.S. National Security Agency is considering restricting AI cryptography research; Google, OpenAI, and Anthropic have suspended related work",
-      "paragraphs": [
-        "Two people familiar with the matter told Reuters that the U.S. National Security Agency (NSA) is considering restricting AI companies' cryptography research, including requiring researchers to hold security clearances and giving the NSA priority access to major findings in AI codebreaking. Google, OpenAI, and Anthropic have suspended such research at the NSA's request.",
-        "If security clearances are required, this would be the strictest U.S. restriction on cryptography technology since the 1990s. OpenAI and Anthropic said on Saturday that slowing legitimate research cannot prevent adversaries from making similar discoveries.",
-        "Reuters"
-      ],
-      "published": "2026-12-07T01:24:35+00:00",
-      "link": "https://t.me/zaihua_news/4022",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-07T10:14:01.690762+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
     "zaihua_news/4023": {
       "id": "zaihua_news/4023",
       "title": "🅰️ Gurman says Apple internally discussed building an AI agent app store",
@@ -1288,10 +1207,17 @@
       "published": "2026-12-07T02:02:22+00:00",
       "link": "https://t.me/zaihua_news/4023",
       "media": [],
-      "media_sent": false,
+      "media_sent": true,
       "first_seen_at": "2026-12-07T10:14:01.690762+00:00",
       "media_next_index": 0,
-      "text_next_index": 0
+      "text_next_index": 0,
+      "zh_parts": [
+        "🅰️ 根据 Gurman 的说法，苹果公司内部曾讨论过开发一个专门用于发布人工智能相关应用程序的商店（即应用商店）。",
+        "彭博社记者马克·古尔曼（Mark Gurman）在12月6日表示，苹果公司内部曾讨论过为人工智能（AI）应用程序创建一个专门的“应用商店”。其中一个设想是：当用户下载某个iPhone应用程序时，该应用程序会自动安装一个与之配套的AI辅助工具；这一机制类似于目前某些应用程序会附带iMessage扩展功能的方式。",
+        "iOS 27 已经内置了一种隐藏机制，该机制可以在应用程序安装时自动添加 Siri 扩展程序（例如 “Ask ChatGPT”）。苹果公司可以通过配置更新远程禁用这些扩展程序；目前，ChatGPT 是唯一被允许使用的扩展程序。",
+        "Gurman 表示，将代理机构与应用程序结合在一起，将使苹果能够继续维持其现有的 App Store 商业模式。他估计，该业务每年的收入超过 200 亿美元；如果苹果放弃使用传统应用程序，这部分收入可能会受到影响。",
+        "iClarified | 马克·古尔曼（Mark Gurman）"
+      ]
     },
     "zaihua_news/4024": {
       "id": "zaihua_news/4024",
