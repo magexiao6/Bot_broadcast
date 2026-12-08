@@ -36,9 +36,10 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
           TG_EN_URL: ${{ vars.TG_EN_URL }}
-          GEMINI_MODEL: gemini-3.8-flash
+          SILICONFLOW_MODEL: tencent/Hunyuan-MT-7B
+          SILICONFLOW_REQUEST_INTERVAL: "1.0"
           MAX_HISTORY_PAGES: "25"
           MAX_BATCHES_PER_RUN: "12"
           MAX_SEND_PER_RUN: "60"
