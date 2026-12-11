@@ -1287,7 +1287,151 @@
     "zaihua_news/4125",
     "zaihua_news/4126"
   ],
-  "pending": {},
+  "pending": {
+    "zaihua_news/4127": {
+      "id": "zaihua_news/4127",
+      "title": "Phantom Blade Zero Wins Best Action Game at TGA2026",
+      "paragraphs": [
+        "On December 11, the 2026 Game Awards (TGA 2026) announced that Phantom Blade Zero won Best Action Game.",
+        "Gamersky"
+      ],
+      "published": "2026-12-11T03:13:41+00:00",
+      "link": "https://t.me/zaihua_news/4127",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/DA1gJQOVN5DkMZFpJLdeWCTtvlRU41z0kHeSa-oGQPl3JpYdpJfmdoCXiT49klcMo3l6prBwUEB2NbFMcuT8wczigcu-y21_QT0TMNBlqBgt44U9JPwH_695XntCyIPR9gSpC-CQI_h3-CGGl2HY2ymY_apbLvC5SVNq4ACfp8E73q7dFfCvNVHe9DlKz2os4b4G6dRz4nfhhR89TzKJrjK-epCmWS7kWlGhC-YyxJzhJ_7itG6IaQ4F0M82KmP1qn0yjARDgub2wsJGnBv40_VMPPhwZSjt8mcSkVwA6pHcUUpfe_ha5yy9WqCI0L0U6tmKuSVboa9lfdW8Rkd11g.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/Bm4WgqCDl8q5_wGr8ct7iDAR4pG8d0HXp15lSv8bfGK_leDArlIDPzJ7qRVgHhWtYnP9W8V6KcqVb8U9xy47Gq6QdAh6i3YsRJllXTipDdtfqcFDp328dEUQ7OPoJbYVxKeEqcSZwkj_mXzvcy1nIWEQda2S-jKbT7PlNcJk52jjFF-pq7IGuUc19FCGKUcGfSdohDNmj4zLhAN8hQkDq9NLbE0W2av2yZW0ib7IRZmITqzDynlu0CjxqzUvxpFQjLC33Suo6O9pQep1_VWb8nJmn-teQ4K8_ah_aj8MkYol1uSu0WyGvaMNY2BpW3TWaepmsb_2l5u8CdPB2sIpvA.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T09:06:08.017738+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4129": {
+      "id": "zaihua_news/4129",
+      "title": "🤖 Anthropic CEO Amodei Recalls Baidu Experience: Résumé Nearly Got Screened Out, Later Left Over Disagreement with Andrew Ng",
+      "paragraphs": [
+        "In a Time interview, Anthropic CEO Dario Amodei recalled that when he applied to Baidu's San Francisco AI lab in 2014, his résumé was almost discarded; hiring manager Greg Diamos invited him for an interview because of a paper he co-authored during cancer research at Stanford. His research at Baidu showed that model size was directly related to speech recognition performance, becoming an early basis for AI \"Scaling Law\" exploration.",
+        "He said he often worked through the night, and later had disagreements with the lab's chief scientist Andrew Ng over commercialization and basic research; after an argument, he received an exit email and left Baidu. Andrew Ng declined to comment on this.",
+        "Big Technology"
+      ],
+      "published": "2026-12-11T03:59:14+00:00",
+      "link": "https://t.me/zaihua_news/4129",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T09:06:08.017738+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4130": {
+      "id": "zaihua_news/4130",
+      "title": "GTA 6 wins 7 TGA awards, including Game of the Year",
+      "paragraphs": [
+        "2026 TGA Game of the Year: Grand Theft Auto VI (Grand Theft Auto VI)"
+      ],
+      "published": "2026-12-11T04:20:37+00:00",
+      "link": "https://t.me/zaihua_news/4130",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T09:06:08.017738+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4132": {
+      "id": "zaihua_news/4132",
+      "title": "Hong Kong FPS to connect to UnionPay QR code payment on December 14, covering over 100 million merchants in more than 40 regions",
+      "paragraphs": [
+        "The Hong Kong Monetary Authority and UnionPay International announced that the \"FPS x UnionPay QR Code Payment\" service will be launched on December 14, supporting more than 40 regions including Mainland China, Macao, Taiwan, Japan and South Korea, Malaysia, Thailand, Vietnam, the Philippines, North America, Europe, Australia, and Africa, covering over 100 million merchants. UnionPay merchants in Mainland China will gradually enable this service.",
+        "Hong Kong users can use the mobile banking apps or e-wallets of participating institutions to scan QR codes at merchants of UnionPay and partner networks and make instant payments via FPS. Initially, 9 institutions will participate. According to previous media reports, transaction limits will be determined by banks themselves; the daily transaction limit under simple authentication may be HK$10,000, subject to the announcements of each participating institution.",
+        "Hong Kong 01"
+      ],
+      "published": "2026-12-11T05:12:55+00:00",
+      "link": "https://t.me/zaihua_news/4132",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T09:06:08.017738+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4133": {
+      "id": "zaihua_news/4133",
+      "title": "The Qwen App has launched the “Miss Qwen” theme, the first netizen-co-created IP in China to receive official recognition",
+      "paragraphs": [
+        "The Qwen App has launched the “Miss Qwen” theme. Users can click the “fan” icon at the top of the sidebar, or send “Summon the Miss” in the chat box, to chat and interact with this character. According to IT Home, this is the first IP character for Qwen that was co-created by netizens, officially recognized, and onboarded.",
+        "Officials said that “Miss Qwen” previously went viral online, and fan-made works about her keep appearing. Netizens gave her the backstory of “born into a wealthy family but working every day.”",
+        "IT Home"
+      ],
+      "published": "2026-12-11T06:13:14+00:00",
+      "link": "https://t.me/zaihua_news/4133",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn5.telesco.pe/file/iuY0-npBJNVc7YAfbN69mIF6w7OqdVEVIeI9p7BLs42wy7-PHi5_c2FytCsKPl0e6U5UMoCOvJDddBeNckX9CbO-NRpFajC_axn4QurJklusunDrzWbLsDqeDvym3HLsh8eHm2UcICHCUgZ2V2LyTvxc2GNRG5xduD4SUq-jxfRSUo-xhdGNlRCUckxb3ag5P26MQzutW6g2bl2EjR3rwAfOOczW97tHbJVhSRJYe6rXWhgY56yAm2TGwY0ZW5ejdFBoPoxzqkMyngl7KOOEUbRqA9le6NesmL9GPh-zWZMVWt3C8357swtAWf2qCuUEwZMEFcAfq8tTWaB80oBSeg.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T09:06:08.017738+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4134": {
+      "id": "zaihua_news/4134",
+      "title": "Kimi Work integrates more than 30 office plugins and launches a skill recording feature",
+      "paragraphs": [
+        "On December 9, Kimi announced that Kimi Work has integrated more than 30 office plugins, covering Feishu, DingTalk, WeCom, Tencent Meeting, WPS Cloud Docs, and others. After users connect and authorize, Kimi can invoke these tools within the authorized scope to help handle cross-software tasks.",
+        "This update also launched the \"Skill Recording\" feature, which currently only supports the macOS desktop client. Users demonstrate an operation once, and Kimi can organize the process into a reusable skill.",
+        "Kimi"
+      ],
+      "published": "2026-12-11T07:03:39+00:00",
+      "link": "https://t.me/zaihua_news/4134",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/nCEnJ0nw5T5ZqIur4ED2gu53aXaqcAItMlZopU0gIpNf_k__2r5n4nVYenw8FNbwe9nsm17bJ7ycvwHVngodQ9TD6dGYbkxzH5Jj5GUdx14N4BprFCBY9ovIhMLiianHY2kvZe8A25UUIreawOPVlfNU7zpJnTvk_kYCXjkd3DK08edeYBik8_G7Ok0y90tcBZ6X-2cEtIH54t2mRJtG4aN7IwtkjxyVUfJfytbMrxLi2h4BluzISSR9QEUVFqcXA6BTYBpeU4dxFinMXi5O4kZoL4K2NFAiQu_o60Z0BezzkN8kQT5mdKj3Elqx3N24VilhV2WiGP-erPjMXiuueQ.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T09:06:08.017738+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4135": {
+      "id": "zaihua_news/4135",
+      "title": "123 Cloud Drive announces support for free retrieval of private files during off-peak hours and offers free traffic for the first upload of files.",
+      "paragraphs": [
+        "123 Cloud Drive issues an announcement, announcing that it supports users in retrieving private files for free during off-peak hours (daily from 02:00 to before 09:00), and grants 20G of traffic for the first upload of files each month.",
+        "123 Cloud Drive"
+      ],
+      "published": "2026-12-11T07:52:54+00:00",
+      "link": "https://t.me/zaihua_news/4135",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T09:06:08.017738+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4136": {
+      "id": "zaihua_news/4136",
+      "title": "Trump Signs Executive Order to Push States to Crack Down on Violent Crime",
+      "paragraphs": [
+        "U.S. President Trump, accompanied by FBI Director Kash Patel and Attorney General Todd Blanche, signed an executive order directing the Department of Justice to establish a national compact to combat violent crime with willing governors and state legislatures; the federal government will prioritize grants, law enforcement support, and training for states that implement the compact. Key points of the compact include:",
+        "⦁ Push for sentences of at least 30 years to life, or life without parole, for drive-by shootings, armed robbery, armed carjacking, armed home invasion, attempted murder, and violent personal or sexual assault\n⦁ Impose pretrial detention on repeat offenders and gang members\n⦁ Support state legislation to eradicate all criminal gangs within their borders\n⦁ Impose civil penalties on judges and officials who are excessively lenient toward repeat offenders, and on politicians who knowingly harbor foreign-national criminals who should be deported\n⦁ Prosecute minors who commit serious violent crimes as adults\n⦁ The federal government will prioritize grants, law enforcement support, and training for states that implement the compact\n⦁ Impose the death penalty on those who kill police officers",
+        "The White House"
+      ],
+      "published": "2026-12-11T08:17:47+00:00",
+      "link": "https://t.me/zaihua_news/4136",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T09:06:08.017738+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    }
+  },
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
@@ -1509,6 +1653,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4126,
+  "last_seen_post_id": 4136,
   "mode": "gemini_batch_v2"
 }
