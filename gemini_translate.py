@@ -23,6 +23,31 @@ class TranslationTruncated(ValueError):
     """SiliconFlow stopped before completing the translation."""
 
 
+class InvalidTranslation(ValueError):
+    """The response contains material outside the requested translation."""
+
+
+PROMPT_TEXT = re.compile(
+    r"【[^】\n]*(?:必须遵守|背景(?:说明|信息)|新闻上下文|术语表|前文已确认译法|"
+    r"保护金额|金额保护|本次唯一需要翻译)[^】\n]*】"
+    r"|^[ \t]*(?:把下面的文本(?:忠实)?翻译成简体中文|只输出(?:对应的简体中文)?译文|"
+    r"原样保留 ZXQAMOUNT|术语[：:])",
+    re.MULTILINE,
+)
+EXTRA_LABEL = re.compile(
+    r"(?:^|[。！？（(])[ \t]*(译文|译者注|译者说明|编者按|翻译结果|翻译说明|"
+    r"背景说明|补充说明|注释|来源|translation|translator['’]s note|sources?)[ \t]*[：:]",
+    re.IGNORECASE | re.MULTILINE,
+)
+SOURCE_LABEL = re.compile(r"^[ \t]*(?:sources?|来源)[ \t]*[：:]", re.IGNORECASE | re.MULTILINE)
+PARAGRAPH_BREAK = re.compile(r"\r?\n[ \t]*\r?\n")
+MONEY_TOKEN = re.compile(r"ZXQAMOUNT(?:\d+|[.…]+)QXZ")
+ADDED_MARKUP = re.compile(
+    r"^[ \t]*(?:\x60{3}|\*{2}|_{2}|#{1,6}[ \t]+)|</?(?:b|strong|i|em)>",
+    re.MULTILINE | re.IGNORECASE,
+)
+
+
 # Protect monetary values from being scaled, rounded, or invented by the model.
 MONEY_RE = re.compile(
     r"(?P<currency>US\$|CA\$|AU\$|NZ\$|HK\$|S\$|USD|CAD|AUD|NZD|HKD|SGD|\$)\s*"
@@ -107,10 +132,6 @@ def _restore_money(translation, replacements):
     return translation
 
 
-def _mask_money_for_context(text):
-    return MONEY_RE.sub("[金额数值已隐藏]", text)
-
-
 def _build_glossary(article_context):
     # Specific names first. These mappings are used only as translation guidance.
     terms = [
@@ -131,40 +152,44 @@ def _build_glossary(article_context):
     return terms
 
 
-def _build_prompt(original, context, glossary, previous_pairs, money_tokens):
-    lines = [
-        "把下面的英文新闻片段翻译成简体中文，只输出译文，不要额外解释。",
-        "【必须遵守】",
-        "1. 忠实翻译原文，不得增加原文没有的信息、背景介绍、来源介绍、编辑按、译者注、总结或评价。",
-        "2. 不要添加括号解释。例如媒体、品牌或机构名称后面，不要擅自补充‘这是一份报纸或杂志的名称’之类说明。",
-        "3. 人名、公司、品牌、媒体和产品名：有明确、通行的官方中文名称时使用官方名称；没有把握时保留原文，不要猜测或随意音译。",
-        "4. 同一篇新闻中的同一个人名、机构名和产品名必须始终使用同一种译法；参考下方术语表和前文译法。",
-        "5. 数字、金额、币种、数量级、百分比、日期和单位必须准确。严禁补零、扩大或缩小数量级、四舍五入、推测或改写数值。",
-        "6. 特别注意：$1 是 1美元，不是100万美元；$1.5 million 是150万美元；不得把 to $1 翻译成100万美元。",
-        "7. ZXQAMOUNT...QXZ 是受保护的金额占位符，必须逐字原样保留，不得翻译、改写、删除或重复。",
-        "8. 不要把普通用户名、@账号、转发来源或署名当作新闻内容翻译。若待翻译文本本身只是用户名/来源标记，原样输出。",
-        "9. 保留原文的事实关系、否定、比较、时间范围和因果关系，不得自行补全缺失信息。",
-        "【本篇新闻上下文：仅用于判断实体、人名和术语，不要翻译或复述】",
-        context[:8000],
+def _build_prompt(text, glossary, money_tokens, *, retry=False):
+    instruction = (
+        "把下面的文本翻译成简体中文，不要额外解释。"
+        if retry else
+        "把下面的文本忠实翻译成简体中文，只输出译文。保留原文的数字、单位和版本号。"
+    )
+    instructions = [instruction]
+    folded_text = text.casefold()
+    terms = [
+        f"{source} → {target}"
+        for source, target in glossary
+        if source.casefold() in folded_text
     ]
+    if terms:
+        instructions.append("术语：" + "、".join(terms))
+    if any(token in text for token in money_tokens):
+        instructions.append("原样保留 ZXQAMOUNT 开头的占位符。")
+    return "\n".join(instructions) + "\n\n" + text
 
-    if glossary:
-        lines.append("【本篇术语表：优先采用以下译法】")
-        lines.extend(f"{source} → {target}" for source, target in glossary)
 
-    if previous_pairs:
-        lines.append("【本篇前文已确认译法：仅用于保持专名一致，不要复述】")
-        for source, target in previous_pairs[-5:]:
-            lines.append(f"原文片段：{source[:500]}\n已采用译法：{target[:500]}")
-
-    if money_tokens:
-        lines.append("【金额保护】以下金额已用占位符替代，必须原样保留：")
-        lines.extend(money_tokens)
-
-    lines.append("【本次唯一需要翻译的文本】")
-    lines.append(original)
-    lines.append("只输出对应的简体中文译文。")
-    return "\n\n".join(lines)
+def validate_translation(source, translation):
+    """Reject prompt echoes and added sections before sending or caching a translation."""
+    if not isinstance(translation, str) or not translation.strip():
+        raise InvalidTranslation("SiliconFlow returned an empty translation")
+    if any(match.group() not in source for match in PROMPT_TEXT.finditer(translation)):
+        raise InvalidTranslation("SiliconFlow included translation instructions or context")
+    if PARAGRAPH_BREAK.search(translation) and not PARAGRAPH_BREAK.search(source):
+        raise InvalidTranslation("SiliconFlow returned more than the requested paragraph")
+    for match in EXTRA_LABEL.finditer(translation):
+        label = match.group(1).casefold()
+        if label in {"来源", "source", "sources"} and SOURCE_LABEL.search(source):
+            continue
+        if not any(label == original.group(1).casefold() for original in EXTRA_LABEL.finditer(source)):
+            raise InvalidTranslation("SiliconFlow added a label or note")
+    if any(token not in source for token in MONEY_TOKEN.findall(translation)):
+        raise InvalidTranslation("SiliconFlow added an unexpected amount placeholder")
+    if any(match.group() not in source for match in ADDED_MARKUP.finditer(translation)):
+        raise InvalidTranslation("SiliconFlow added formatting markup")
 
 
 def _request_translation(session, api_key, prompt, max_tokens):
@@ -219,31 +244,19 @@ def _request_translation(session, api_key, prompt, max_tokens):
                 part.get("text", "") for part in content if isinstance(part, dict)
             )
         if not isinstance(content, str) or not content.strip():
-            raise ValueError("SiliconFlow returned an empty translation")
+            raise InvalidTranslation("SiliconFlow returned an empty translation")
         return content.strip()
 
     raise RuntimeError("SiliconFlow retry loop exhausted")
 
 
 def _translate_with_short_prompt(session, api_key, text, glossary, money_tokens):
-    instructions = [
-        "把下面的文本翻译成简体中文，只输出译文，不要额外解释。",
-        "保留准确的数字、单位和版本号。没有通行中文名的品牌和产品名保留原文。",
-    ]
-    folded_text = text.casefold()
-    matching_terms = [
-        f"{source} → {target}"
-        for source, target in glossary
-        if source.casefold() in folded_text
-    ]
-    if matching_terms:
-        instructions.append("术语：" + "；".join(matching_terms))
-    if any(token in text for token in money_tokens):
-        instructions.append("保留原文中的金额占位符 ZXQAMOUNT…QXZ，逐字照抄。")
-    prompt = "\n".join(instructions) + "\n\n" + text
+    prompt = _build_prompt(text, glossary, money_tokens, retry=True)
     max_tokens = min(MAX_OUTPUT_TOKENS, max(1536, len(text) * 3 + 256))
     try:
-        return _request_translation(session, api_key, prompt, max_tokens)
+        translation = _request_translation(session, api_key, prompt, max_tokens)
+        validate_translation(text, translation)
+        return translation
     except TranslationTruncated:
         # Split only at whitespace so a word or protected amount stays intact.
         minimum_side = max(24, len(text) // 4)
@@ -274,17 +287,14 @@ def _translate_with_short_prompt(session, api_key, text, glossary, money_tokens)
     return " ".join(translations)
 
 
-def _translate_one_part(session, api_key, original, context, glossary, previous_pairs):
+def _translate_one_part(session, api_key, original, glossary):
     if _is_username_metadata(original):
         print("Skip translation for username/source metadata:", original, flush=True)
         return original
 
     protected, replacements = _protect_money(original)
-    masked_context = _mask_money_for_context(context)
-    tokens = list(replacements.keys())
-    prompt = _build_prompt(
-        protected, masked_context, glossary, previous_pairs, tokens
-    )
+    tokens = list(replacements)
+    prompt = _build_prompt(protected, glossary, tokens)
 
     max_tokens = min(MAX_OUTPUT_TOKENS, max(1024, len(protected) * 3 + 256))
     use_short_prompt = False
@@ -293,7 +303,8 @@ def _translate_one_part(session, api_key, original, context, glossary, previous_
         if not use_short_prompt:
             try:
                 translation = _request_translation(session, api_key, prompt, max_tokens)
-            except TranslationTruncated as exc:
+                validate_translation(protected, translation)
+            except (TranslationTruncated, InvalidTranslation) as exc:
                 print(f"{exc}; retrying with a shorter prompt.", flush=True)
                 use_short_prompt = True
         if use_short_prompt:
@@ -304,18 +315,19 @@ def _translate_one_part(session, api_key, original, context, glossary, previous_
             )
         try:
             translation = _restore_money(translation, replacements)
+            validate_translation(original, translation)
             return translation.strip()
         except ValueError:
             if content_attempt == 2:
                 raise
-            print("SiliconFlow changed a protected amount; retrying this paragraph.", flush=True)
+            print("SiliconFlow returned an invalid paragraph; retrying.", flush=True)
             time.sleep(2)
 
     raise ValueError("Unable to preserve monetary values")
 
 
 def translate_news_batch(news_items):
-    """Translate up to five news posts; preserve article context and paragraph order.
+    """Translate up to five news posts, one title or paragraph per request.
 
     Return shape remains compatible with bot.py:
     {news_id: [Chinese title, Chinese paragraph, ...]}.
@@ -340,9 +352,7 @@ def translate_news_batch(news_items):
             ):
                 raise ValueError(f"Duplicate ID or invalid English paragraphs: {news_id}")
 
-            context = "\n\n".join(parts)
-            glossary = _build_glossary(context)
-            previous_pairs = []
+            glossary = _build_glossary("\n\n".join(parts))
             zh_parts = []
 
             for index, original in enumerate(parts, start=1):
@@ -351,10 +361,9 @@ def translate_news_batch(news_items):
                     flush=True,
                 )
                 chinese = _translate_one_part(
-                    session, api_key, original, context, glossary, previous_pairs
+                    session, api_key, original, glossary
                 )
                 zh_parts.append(chinese)
-                previous_pairs.append((original, chinese))
 
                 if REQUEST_INTERVAL > 0:
                     time.sleep(REQUEST_INTERVAL)

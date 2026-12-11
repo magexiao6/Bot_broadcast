@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 import requests
 from bs4 import BeautifulSoup
 
-from gemini_translate import translate_news_batch
+from gemini_translate import InvalidTranslation, translate_news_batch, validate_translation
 
 BASE_DIR = Path(__file__).resolve().parent
 STATE_FILE = BASE_DIR / "state.json"
@@ -269,6 +269,9 @@ def message_chunks(item):
     if not isinstance(chinese, list) or len(english) != len(chinese):
         raise ValueError("Translation not ready or paragraph count mismatch")
 
+    for en, zh in zip(english, chinese):
+        validate_translation(en, zh)
+
     chunks = []
 
     # 英文标题和中文标题分别加粗
@@ -362,6 +365,7 @@ def deliver_one(state, news_id):
     if "zh_parts" not in item:
         return False
 
+    pieces = message_chunks(item)
     photos = [x for x in item.get("media", []) if x.get("type") == "photo"]
     cursor = item.get("media_next_index", 0)
     if not item.get("media_sent", False):
@@ -394,7 +398,6 @@ def deliver_one(state, news_id):
         item["media_sent"] = True
         save_state(state)
 
-    pieces = message_chunks(item)
     text_cursor = item.get("text_next_index", 0)
     while text_cursor < len(pieces):
         try:
@@ -520,7 +523,16 @@ def main():
             batch_count += 1
             continue
 
-        if not deliver_one(state, news_id):
+        try:
+            delivered = deliver_one(state, news_id)
+        except InvalidTranslation:
+            if item.get("text_next_index", 0):
+                raise
+            print(f"Discarding invalid cached translation for {news_id}; retrying.", flush=True)
+            del item["zh_parts"]
+            save_state(state)
+            continue
+        if not delivered:
             raise RuntimeError("Telegram delivery unfinished; pending progress saved")
         sent_count += 1
 
