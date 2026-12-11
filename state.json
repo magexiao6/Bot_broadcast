@@ -1269,7 +1269,23 @@
     "zaihua_news/4107",
     "zaihua_news/4108",
     "zaihua_news/4109",
-    "zaihua_news/4110"
+    "zaihua_news/4110",
+    "zaihua_news/4111",
+    "zaihua_news/4112",
+    "zaihua_news/4113",
+    "zaihua_news/4114",
+    "zaihua_news/4115",
+    "zaihua_news/4116",
+    "zaihua_news/4117",
+    "zaihua_news/4118",
+    "zaihua_news/4119",
+    "zaihua_news/4120",
+    "zaihua_news/4121",
+    "zaihua_news/4122",
+    "zaihua_news/4123",
+    "zaihua_news/4124",
+    "zaihua_news/4125",
+    "zaihua_news/4126"
   ],
   "pending": {},
   "alerts_sent": [
@@ -1493,6 +1509,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4110,
+  "last_seen_post_id": 4126,
   "mode": "gemini_batch_v2"
 }
