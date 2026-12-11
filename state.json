@@ -1296,9 +1296,50 @@
     "zaihua_news/4136",
     "zaihua_news/4137",
     "zaihua_news/4138",
-    "zaihua_news/4139"
+    "zaihua_news/4139",
+    "zaihua_news/4140",
+    "zaihua_news/4141",
+    "zaihua_news/4142"
   ],
-  "pending": {},
+  "pending": {
+    "zaihua_news/4143": {
+      "id": "zaihua_news/4143",
+      "title": "🤖 Anthropic Co-Founder Announces Donation of Personal Shares to Nearly 20 Million Children Across the U.S.",
+      "paragraphs": [
+        "Anthropic Co-Founder Tom Brown announced that he and his wife will donate their personally held Anthropic shares to nearly 20 million children across the United States. Under the plan, every American child born between 2022 and 2026 will receive a donated share through their respective “Trump Account.”",
+        "Brown said all Americans should benefit from the economic growth and potential to cure diseases brought by AI, and he hopes to give the next generation an economic stake in America’s future from birth. Previously, tech leaders including Michael Dell, Musk, and the President of SpaceX had also joined the donation effort for the account.",
+        "Tom Brown"
+      ],
+      "published": "2026-12-11T16:31:09+00:00",
+      "link": "https://t.me/zaihua_news/4143",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T19:21:26.927763+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4144": {
+      "id": "zaihua_news/4144",
+      "title": "OpenAI releases flagship model GPT-6.3 Astra, first to natively understand audio and video, API price unchanged",
+      "paragraphs": [
+        "OpenAI releases flagship model GPT-6.3 Astra, available starting today to ChatGPT and Codex Plus, Pro, Business, Edu, and Enterprise users and via API, with API pricing unchanged at $8 per million input tokens and $40 per million output tokens.",
+        "The new model is the first to directly understand audio and video. Usage for Plus, Pro, and Business users is increased to 3 times that of the previous generation, and API speed is improved by 25%. A new Persistent mode is added, allowing the model to work independently on a single request for hours or even more than a day, continuously questioning assumptions and learning from failures. Under a 24-hour time limit, its score on difficult mathematical research problems rose from 67.3% to 78.5%, and KernelGen for writing high-performance AI hardware kernels rose from 60.8% to 76.5%",
+        "OpenAI"
+      ],
+      "published": "2026-12-11T19:04:40+00:00",
+      "link": "https://t.me/zaihua_news/4144",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn5.telesco.pe/file/NTqo5SiecONaLh0LvPyd0WzXHxT-Vmp8t-ETkugGZoyv4VWzI42olTL_eRlvA2G_i2skr-N8AHlRHq7PhsddqZeCLH7L6gQhcJyAaHqtVCBqhcvc1dYJ_vHnRxgTYeWWNW7U245KxEreqzJllIAihVmYrpF7huByfNrNf_Ljpn5bY6bAAMhsImwkTrWyT2Xj3pIjkcpmw-53MS-ZJwg6Aa8cWOtMeVzBv7btRbS80zNAjr9Ij1pck5Rm8E-CEhcup0-Xjp0phXfvzc0wp-3eE5V-i_Q7T9MnlMOL4CpZnVjKL2n2nIMRlOulQk9l6dRsEopgCUcUFW-Q6nsUXrcWbw.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T19:21:26.927763+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    }
+  },
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
@@ -1520,6 +1561,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4139,
+  "last_seen_post_id": 4144,
   "mode": "gemini_batch_v2"
 }
