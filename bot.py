@@ -1,4 +1,4 @@
-"""Fetch public Telegram channel history, translate via Gemini, publish bilingual news."""
+"""Fetch public Telegram channel history, translate via SiliconFlow, publish bilingual news."""
 import json
 import os
 import re
@@ -275,16 +275,15 @@ def message_chunks(item):
     title_en = english[0]
     title_zh = chinese[0]
 
-    current_plain = title_en + "\n\n" + title_zh
-
-    current_html = (
-        f"<b>{html.escape(title_en)}</b>\n\n"
-        f"<b>{html.escape(title_zh)}</b>"
-    )
+    current_plain = title_en
+    current_html = f"<b>{html.escape(title_en)}</b>"
+    if title_en.strip() != title_zh.strip():
+        current_plain += "\n\n" + title_zh
+        current_html += f"\n\n<b>{html.escape(title_zh)}</b>"
 
     for en, zh in zip(english[1:], chinese[1:]):
 
-        pair = en + "\n\n" + zh
+        pair = en if en.strip() == zh.strip() else en + "\n\n" + zh
 
         for fragment in split_text(pair, TEXT_CHUNK_SIZE):
 
@@ -477,13 +476,13 @@ def main():
         news_id, item = ordered[0]
         if "zh_parts" not in item:
             if batch_count >= MAX_BATCHES_PER_RUN:
-                print("Reached Gemini batch budget for this run; remaining news kept in pending.")
+                print("Reached translation batch budget for this run; remaining news kept in pending.")
                 break
             untranslated = [(key, value) for key, value in ordered if "zh_parts" not in value]
             capacity = min(BATCH_SIZE, MAX_SEND_PER_RUN - sent_count)
             batch = untranslated[:capacity]
             payload = [{"id": key, "parts": english_parts(value)} for key, value in batch]
-            print(f"Gemini request {batch_count + 1}: translating {len(payload)} news posts.")
+            print(f"SiliconFlow batch {batch_count + 1}: translating {len(payload)} news posts.")
             try:
                 translations = translate_news_batch(payload)
 
@@ -495,7 +494,7 @@ def main():
 
                 if status in (429, 500, 502, 503, 504):
                     print(
-                        f"Gemini 暂时不可用：HTTP {status}，"
+                        f"SiliconFlow 暂时不可用：HTTP {status}，"
                         "保留待处理新闻，下次运行继续翻译"
                     )
                     save_state(state)
@@ -505,7 +504,7 @@ def main():
 
             except (requests.Timeout, requests.ConnectionError) as exc:
                 print(
-                    f"Gemini 网络异常：{type(exc).__name__}，"
+                    f"SiliconFlow 网络异常：{type(exc).__name__}，"
                     "保留待处理新闻，下次运行重试"
                 )
                 save_state(state)
@@ -513,7 +512,7 @@ def main():
 
             except (RuntimeError, ValueError, KeyError) as exc:
                 raise RuntimeError(
-                    f"Gemini 翻译结果异常：{exc}"
+                    f"SiliconFlow 翻译结果异常：{exc}"
                 ) from exc
             for key, _ in batch:
                 state["pending"][key]["zh_parts"] = translations[key]
@@ -526,7 +525,7 @@ def main():
         sent_count += 1
 
     print(f"Run finished: sent {sent_count}; left {len(state['pending'])} pending; "
-          f"Gemini requests {batch_count}.")
+          f"SiliconFlow batches {batch_count}.")
 
 
 if __name__ == "__main__":

@@ -111,16 +111,16 @@ def _build_glossary(article_context):
         ("Yangtze Memory Technologies Co., Ltd.", "长江存储科技有限责任公司"),
         ("Yangtze Memory Technologies", "长江存储科技"),
         ("Yangtze Memory", "长江存储"),
-        ("The Paper", "澎湃新闻（媒体名称）"),
+        ("The Paper", "澎湃新闻"),
         ("Jensen Huang", "黄仁勋"),
-        ("OpenAI", "OpenAI（品牌名，保留英文）"),
-        ("Xiaoxiaobai Pro", "Xiaoxiaobai Pro（产品名称，保留原文）"),
+        ("OpenAI", "OpenAI"),
+        ("Xiaoxiaobai Pro", "Xiaoxiaobai Pro"),
     ]
 
     # This is the person identified in the user's example, not a global mapping
     # for every person named Liu He in unrelated articles.
     if re.search(r"\bbrand\s+general\s+manager\s+Liu\s+He\b", article_context, re.I):
-        terms.append(("Liu He", "刘赫（本篇新闻中的品牌总经理；全文统一使用刘赫）"))
+        terms.append(("Liu He", "刘赫"))
 
     return terms
 
