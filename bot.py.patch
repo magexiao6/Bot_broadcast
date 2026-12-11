@@ -1,0 +1,42 @@
+*** Begin Patch
+*** Update File: bot.py
+@@
+-    current_plain = title_en + "\n\n" + title_zh
+-
+-    current_html = (
+-        f"<b>{html.escape(title_en)}</b>\n\n"
+-        f"<b>{html.escape(title_zh)}</b>"
+-    )
++    # If a segment is only a username/source marker, the translator returns
++    # it unchanged. Show it once instead of duplicating it as a translation.
++    if title_en.strip() == title_zh.strip():
++        current_plain = title_en
++        current_html = f"<b>{html.escape(title_en)}</b>"
++    else:
++        current_plain = title_en + "\n\n" + title_zh
++        current_html = (
++            f"<b>{html.escape(title_en)}</b>\n\n"
++            f"<b>{html.escape(title_zh)}</b>"
++        )
+@@
+-        pair = en + "\n\n" + zh
++        pair = en if en.strip() == zh.strip() else en + "\n\n" + zh
+@@
+-                print("Reached Gemini batch budget for this run; remaining news kept in pending.")
++                print("Reached translation batch budget for this run; remaining news kept in pending.")
+@@
+-            print(f"Gemini request {batch_count + 1}: translating {len(payload)} news posts.")
++            print(f"SiliconFlow request {batch_count + 1}: translating {len(payload)} news posts.")
+@@
+-                        f"Gemini 暂时不可用：HTTP {status}，"
++                        f"SiliconFlow 暂时不可用：HTTP {status}，"
+@@
+-                    f"Gemini 网络异常：{type(exc).__name__}，"
++                    f"SiliconFlow 网络异常：{type(exc).__name__}，"
+@@
+-                    f"Gemini 翻译结果异常：{exc}"
++                    f"SiliconFlow 翻译结果异常：{exc}"
+@@
+-          f"Gemini requests {batch_count}.")
++          f"SiliconFlow batches {batch_count}.")
+*** End Patch
