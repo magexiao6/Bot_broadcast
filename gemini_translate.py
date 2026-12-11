@@ -15,7 +15,13 @@ MODEL = os.getenv("SILICONFLOW_MODEL", "tencent/Hunyuan-MT-7B").strip()
 API_URL = "https://api.siliconflow.cn/v1/chat/completions"
 RETRYABLE_STATUS = {408, 429, 500, 502, 503, 504}
 MAX_ATTEMPTS = 3
+MAX_OUTPUT_TOKENS = 4096
 REQUEST_INTERVAL = float(os.getenv("SILICONFLOW_REQUEST_INTERVAL", "1.0"))
+
+
+class TranslationTruncated(ValueError):
+    """SiliconFlow stopped before completing the translation."""
+
 
 # Protect monetary values from being scaled, rounded, or invented by the model.
 MONEY_RE = re.compile(
@@ -161,13 +167,13 @@ def _build_prompt(original, context, glossary, previous_pairs, money_tokens):
     return "\n\n".join(lines)
 
 
-def _request_translation(session, api_key, prompt, original_length):
+def _request_translation(session, api_key, prompt, max_tokens):
     payload = {
         "model": MODEL,
         "messages": [{"role": "user", "content": prompt}],
         "stream": False,
         "temperature": 0.2,
-        "max_tokens": max(512, min(4096, original_length * 3 + 256)),
+        "max_tokens": max_tokens,
     }
     headers = {
         "Authorization": f"Bearer {api_key}",
@@ -199,9 +205,13 @@ def _request_translation(session, api_key, prompt, original_length):
         try:
             choice = response.json()["choices"][0]
             if choice.get("finish_reason") == "length":
-                raise ValueError("SiliconFlow translation was truncated")
+                raise TranslationTruncated(
+                    f"SiliconFlow translation was truncated (max_tokens={max_tokens})"
+                )
             content = choice["message"]["content"]
-        except (ValueError, KeyError, IndexError, TypeError) as exc:
+        except TranslationTruncated:
+            raise
+        except (ValueError, KeyError, IndexError, TypeError, AttributeError) as exc:
             raise ValueError("SiliconFlow returned an invalid translation response") from exc
 
         if isinstance(content, list):
@@ -213,6 +223,55 @@ def _request_translation(session, api_key, prompt, original_length):
         return content.strip()
 
     raise RuntimeError("SiliconFlow retry loop exhausted")
+
+
+def _translate_with_short_prompt(session, api_key, text, glossary, money_tokens):
+    instructions = [
+        "把下面的文本翻译成简体中文，只输出译文，不要额外解释。",
+        "保留准确的数字、单位和版本号。没有通行中文名的品牌和产品名保留原文。",
+    ]
+    folded_text = text.casefold()
+    matching_terms = [
+        f"{source} → {target}"
+        for source, target in glossary
+        if source.casefold() in folded_text
+    ]
+    if matching_terms:
+        instructions.append("术语：" + "；".join(matching_terms))
+    if any(token in text for token in money_tokens):
+        instructions.append("保留原文中的金额占位符 ZXQAMOUNT…QXZ，逐字照抄。")
+    prompt = "\n".join(instructions) + "\n\n" + text
+    max_tokens = min(MAX_OUTPUT_TOKENS, max(1536, len(text) * 3 + 256))
+    try:
+        return _request_translation(session, api_key, prompt, max_tokens)
+    except TranslationTruncated:
+        # Split only at whitespace so a word or protected amount stays intact.
+        minimum_side = max(24, len(text) // 4)
+        split = min(
+            (
+                match for match in re.finditer(r"\s+", text)
+                if match.start() >= minimum_side
+                and match.end() <= len(text) - minimum_side
+            ),
+            key=lambda match: (
+                text[match.start() - 1] not in ".!?;",
+                abs(match.start() - len(text) // 2),
+            ),
+            default=None,
+        )
+        if split is None:
+            raise
+
+    print("SiliconFlow still truncated the translation; splitting the source fragment.", flush=True)
+    fragments = (text[:split.start()], text[split.end():])
+    translations = []
+    for fragment in fragments:
+        if REQUEST_INTERVAL > 0:
+            time.sleep(REQUEST_INTERVAL)
+        translations.append(
+            _translate_with_short_prompt(session, api_key, fragment, glossary, money_tokens)
+        )
+    return " ".join(translations)
 
 
 def _translate_one_part(session, api_key, original, context, glossary, previous_pairs):
@@ -227,11 +286,22 @@ def _translate_one_part(session, api_key, original, context, glossary, previous_
         protected, masked_context, glossary, previous_pairs, tokens
     )
 
+    max_tokens = min(MAX_OUTPUT_TOKENS, max(1024, len(protected) * 3 + 256))
+    use_short_prompt = False
     # Retry once if the model alters a protected money token.
     for content_attempt in range(1, 3):
-        translation = _request_translation(
-            session, api_key, prompt, len(protected)
-        )
+        if not use_short_prompt:
+            try:
+                translation = _request_translation(session, api_key, prompt, max_tokens)
+            except TranslationTruncated as exc:
+                print(f"{exc}; retrying with a shorter prompt.", flush=True)
+                use_short_prompt = True
+        if use_short_prompt:
+            if REQUEST_INTERVAL > 0:
+                time.sleep(REQUEST_INTERVAL)
+            translation = _translate_with_short_prompt(
+                session, api_key, protected, glossary, tokens
+            )
         try:
             translation = _restore_money(translation, replacements)
             return translation.strip()
