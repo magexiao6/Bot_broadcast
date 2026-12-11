@@ -2,6 +2,7 @@
 import json
 import os
 import re
+import html
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -260,30 +261,53 @@ def split_text(text, limit):
     return pieces
 
 
+
 def message_chunks(item):
     english = english_parts(item)
     chinese = item.get("zh_parts")
+
     if not isinstance(chinese, list) or len(english) != len(chinese):
         raise ValueError("Translation not ready or paragraph count mismatch")
 
     chunks = []
-    current = ""
-    for en, zh in zip(english, chinese):
+
+    # 英文标题和中文标题分别加粗
+    title_en = english[0]
+    title_zh = chinese[0]
+
+    current_plain = title_en + "\n\n" + title_zh
+
+    current_html = (
+        f"<b>{html.escape(title_en)}</b>\n\n"
+        f"<b>{html.escape(title_zh)}</b>"
+    )
+
+    for en, zh in zip(english[1:], chinese[1:]):
+
         pair = en + "\n\n" + zh
+
         for fragment in split_text(pair, TEXT_CHUNK_SIZE):
-            candidate = current + "\n\n" + fragment if current else fragment
+
+            candidate = current_plain + "\n\n" + fragment
+
             if utf16_length(candidate) > TEXT_CHUNK_SIZE:
-                if current:
-                    chunks.append(current)
-                current = fragment
+                if current_plain:
+                    chunks.append(current_html)
+
+                current_plain = fragment
+                current_html = html.escape(fragment)
+
             else:
-                current = candidate
-    if current:
-        chunks.append(current)
+                current_plain = candidate
+                current_html += "\n\n" + html.escape(fragment)
+
+    if current_html:
+        chunks.append(current_html)
+
     if not chunks:
         raise ValueError("News body is empty")
-    return chunks
 
+    return chunks
 
 def post_telegram(method, *, data=None, files=None, timeout=45):
     if not BOT_TOKEN or not CHAT_ID:
@@ -377,7 +401,11 @@ def deliver_one(state, news_id):
         try:
             post_telegram(
                 "sendMessage",
-                data={"chat_id": CHAT_ID, "text": pieces[text_cursor]},
+                data={
+                    "chat_id": CHAT_ID,
+                    "text": pieces[text_cursor],
+                    "parse_mode": "HTML"
+                },
                 timeout=45,
             )
         except RuntimeError as exc:
