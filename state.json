@@ -1295,7 +1295,29 @@
     "zaihua_news/4135",
     "zaihua_news/4136"
   ],
-  "pending": {},
+  "pending": {
+    "zaihua_news/4137": {
+      "id": "zaihua_news/4137",
+      "title": "Shanghai Communications Administration Summons Bilibili over Fraud-Related Issues and Orders Rectification Within a Time Limit",
+      "paragraphs": [
+        "Recently, the Shanghai Communications Administration conducted an on-site inspection of Bilibili and, together with the Shanghai Public Security Bureau Anti-Fraud Center, summoned relevant persons in charge of the platform for talks, ordering the platform to rectify within a time limit over issues such as inadequate implementation of anti-fraud responsibilities and the continued spillover of fraud-related risks.",
+        "The Shanghai Communications Administration required the platform to strengthen fraud-related monitoring and handling of accounts and various businesses, verify the functions and purposes of applications and mini programs as well as the real identities of their operators, and promptly verify, handle, and provide feedback on fraud-related leads reported by relevant departments.",
+        "National Business Daily"
+      ],
+      "published": "2026-12-11T10:07:51+00:00",
+      "link": "https://t.me/zaihua_news/4137",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/qR3BSQLzZQZnQJvity327dQ3yAhf9WyNTDOw3jls47srARC-6sniCda9SKN-0tC2h5uZL_UAQVSbUcMo-oGZ1ZzG1H9Faiy2YXC9SJ-bt9TJ5LwitaWM5lLdsxfKRRVIGYpYmhBPGVpOvtT5HM5AlPQlek1XkAOZJ4eGWg-2uITbulM8mpEQfRCT8YESqwXoMiAHXN_VaaHWXdkIdoYPwavc4OMgawFHx3bUSzYgqnIEbjtnd61iY-e2UK4UgHGRXK9vye8iYEci-zhd8viW4zyQeNauM8yRCcYL8aVMqTPN-g6TbSFzt6wTAw3eq3HCyLtg4rvdxbDmmefeg8BKaw.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-11T10:12:10.035902+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    }
+  },
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
@@ -1517,6 +1539,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4136,
+  "last_seen_post_id": 4137,
   "mode": "gemini_batch_v2"
 }
