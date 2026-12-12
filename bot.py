@@ -1,4 +1,4 @@
-"""Fetch public Telegram channel history, translate via SiliconFlow, publish bilingual news."""
+"""Fetch public Telegram channel history, translate via Gemini or SiliconFlow, publish bilingual news."""
 import json
 import os
 import re
@@ -485,7 +485,7 @@ def main():
             capacity = min(BATCH_SIZE, MAX_SEND_PER_RUN - sent_count)
             batch = untranslated[:capacity]
             payload = [{"id": key, "parts": english_parts(value)} for key, value in batch]
-            print(f"SiliconFlow batch {batch_count + 1}: translating {len(payload)} news posts.")
+            print(f"Translation batch {batch_count + 1}: translating {len(payload)} news posts.")
             try:
                 translations = translate_news_batch(payload)
 
@@ -515,7 +515,7 @@ def main():
 
             except (RuntimeError, ValueError, KeyError) as exc:
                 raise RuntimeError(
-                    f"SiliconFlow 翻译结果异常：{exc}"
+                    f"翻译结果异常：{exc}"
                 ) from exc
             for key, _ in batch:
                 state["pending"][key]["zh_parts"] = translations[key]
@@ -537,7 +537,7 @@ def main():
         sent_count += 1
 
     print(f"Run finished: sent {sent_count}; left {len(state['pending'])} pending; "
-          f"SiliconFlow batches {batch_count}.")
+          f"Translation batches {batch_count}.")
 
 
 if __name__ == "__main__":
