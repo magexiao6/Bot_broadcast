@@ -1338,6 +1338,146 @@
       "first_seen_at": "2026-12-11T19:21:26.927763+00:00",
       "media_next_index": 0,
       "text_next_index": 0
+    },
+    "zaihua_news/4145": {
+      "id": "zaihua_news/4145",
+      "title": "Researchers publicly disclosed the iOS sandbox escape vulnerability Hotd0g, stating that apps can read and write other apps' data without authorization",
+      "paragraphs": [
+        "On December 11, security researcher lostfnm publicly disclosed on GitHub the sandbox escape vulnerability Hotd0g, stating that the vulnerability affects iOS 15.0 through 27.3 RC (Release Candidate), and that apps can exploit it to read and write portions of other apps' data without authorization.",
+        "lostfnm stated that the vulnerability was reported to Apple on July 24, 2026, and remained unfixed at the time of disclosure.",
+        "GitHub"
+      ],
+      "published": "2026-12-12T01:14:34+00:00",
+      "link": "https://t.me/zaihua_news/4145",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/SEBW0FaaZ4PVQuBZbPQN0odXu-JTIas4Ywyd-L347gyIjt2IbZop3AzMP9Xdnuo0cAQ-vqz3bpyprhqcmdol2tzmVhp1dZPpgGO0g9Hz5dwIbtHiM06pq05n6lGIZ6RBlVMiaDj_MlRxYGKApRFzsnJw_A5lbUuc1T6N3_ctDYtixgHmfUrY1_BTOxL5SANcPoO7y4UhcDhdXnKgeyUIL7LvkUvp16d-D89nSewpW0tMEbQn1KFL9tKB0YmsKvkcTPHQ3gRYKFHS8YAsPetMTt-rPDAt4I_nLXL4-X344BW40ImL3NzxyPfrVD3kbuGKeYtoiV6wFxqhsqPa73TPKw.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-12T10:13:53.817341+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4146": {
+      "id": "zaihua_news/4146",
+      "title": "OpenFreeMap Says GitHub Reversed the Sponsorship Revenue-Share Ratio and Took the Lion’s Share",
+      "paragraphs": [
+        "OpenFreeMap said on December 10 that since receiving its first one-time sponsorship in September 2024, GitHub Sponsors had counted about $5,400 in sponsorship funds as fees. For personal sponsorships exceeding $4,200, because the 0% cut was reversed into a 100% cut, not a cent arrived; a $1,000 organizational sponsorship received only $60, exactly equal to the additional 6% fee charged.",
+        "OpenFreeMap has submitted a support ticket and recommends that users switch to monthly sponsorships until the issue is resolved.",
+        "Hyperknot"
+      ],
+      "published": "2026-12-12T02:05:12+00:00",
+      "link": "https://t.me/zaihua_news/4146",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/MW3t6QZ6KGMAN4u-oxHXsyDXaCRQjcsHwIu_0Wbi4Hks6Al718i9JQNf8_pXMWqTbwBvwyT4ug17J-0G34mwxXD7qxKBuIJs2ogSu4jLxWsOEs-PPQ09dtf2-0dZosgGp6FYSnsSWH2wBnLydAkXIdFNG-SvGYo47eErdccTCwrzezj9F0HLE8yVxt5IY8d1-qziexm1twGOysMQYEir6offCi4A3c1frmgYPvgBQcjyl9LIGbd6C8RQD9O-g95IY2X8EHud2EX1nh9xMaziDsKNwmrB15FihCNKt5dWxXdGRkeyfJx6loAEMo7GtvzSvbLD0F7Y7rdvLKpRI5IWRw.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-12T10:13:53.817341+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4147": {
+      "id": "zaihua_news/4147",
+      "title": "OpenAI Commercial Product Revenue Still 42% Short of Q4 Target",
+      "paragraphs": [
+        "According to The Wall Street Journal, as of November 2026, OpenAI’s fourth-quarter revenue progress across almost all of its businesses, from individual subscriptions to enterprise sales, is behind expectations, and commercial product revenue remains 42% short of the company’s internal quarterly target.",
+        "OpenAI executives acknowledged that GPT-6.2 Astra received a poor market response after its release, and they hope that launching a new model will drive revenue growth back up.",
+        "The Wall Street Journal"
+      ],
+      "published": "2026-12-12T02:24:08+00:00",
+      "link": "https://t.me/zaihua_news/4147",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-12T10:13:53.817341+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4148": {
+      "id": "zaihua_news/4148",
+      "title": "According to reports, OpenAI is considering going public in early 2027.",
+      "paragraphs": [
+        "OpenAI is telling IPO industry insiders that it is advancing a plan to list in the first half of 2027. According to a person who recently discussed the timing with company management, the company’s private goal is to be ready as soon as possible and aim for an early-year listing.",
+        "Previously, CFO Sarah Friar and President Greg Brockman publicly said that there is a relatively high likelihood that OpenAI will go public at some point in 2027. The company’s IPO valuation would need to exceed the $1.25 trillion valuation from its recent financing.",
+        "Business Insider"
+      ],
+      "published": "2026-12-12T02:50:11+00:00",
+      "link": "https://t.me/zaihua_news/4148",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-12T10:13:53.817341+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4149": {
+      "id": "zaihua_news/4149",
+      "title": "Cryptography researchers jointly call on Anthropic and OpenAI to open models for vulnerability research",
+      "paragraphs": [
+        "A group of cryptography researchers issued a joint statement on December 11, calling on Anthropic and OpenAI to adjust their policies and, while preventing abuse, open frontier models to the cryptography community for finding weaknesses in cryptographic algorithms. The two companies previously said that AI had exposed flaws in some commonly used cryptography and restricted the use of models for related security research. The researchers said attackers can use other models to find the same vulnerabilities, and that restricting defenders instead gives attackers an advantage.",
+        "cryptography-letter.ai"
+      ],
+      "published": "2026-12-12T05:23:41+00:00",
+      "link": "https://t.me/zaihua_news/4149",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://cdn1.telesco.pe/file/S5zjTUPmKDl3WwNgAh7GTP4KfRNPgoR3TW-SUJgCmaRYsHBasrENMQ9t4BRQrFU-zhV3ynageTrFaKwqn2De5FPtWXRB1TzQcZZ9rupFv-6EOTdXuNmjpGRgSiOYa5Cj9xYFyCIhXVDtxoRO7_zAASmvi-S__F4P-t4U6O2LVYZj_sW9IbHcmhA_NxYqhH6ZxB6GV1FmVIqRfSXMK9p3rNGEfbLpPEbDvgdWiLoZ4ePYuMid2qVPMQUrFZAuTw47oB1M5eI8LZ0uzSZGzoBHHwMfoa8wpkv7GvfXvLqNwUyxmsuafPyHWVc7UkoQDmFnE9wD5i_W2ICgqd_HTiVp6g.jpg"
+        }
+      ],
+      "media_sent": false,
+      "first_seen_at": "2026-12-12T10:13:53.817341+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4150": {
+      "id": "zaihua_news/4150",
+      "title": "📱Xu Zhijun says Huawei's 2026 revenue is expected to exceed 1 trillion yuan for the first time, and Ascend shipments have surpassed one million",
+      "paragraphs": [
+        "According to Huawei Xinsheng Community, Huawei Rotating Chairman Xu Zhijun said at the 2026 Global Core Supply Partner Conference that the company's 2026 revenue is expected to exceed RMB 1 trillion for the first time, with overall performance better than expected.",
+        "Xu Zhijun said that in 2026, Ascend shipments have exceeded one million, exceeding expectations at the beginning of the year. He expects that in the next five years, Ascend is expected to achieve 10x growth, and Ascend chips will be updated almost once a year, with computing power doubling each generation.",
+        "Sina Finance"
+      ],
+      "published": "2026-12-12T06:18:09+00:00",
+      "link": "https://t.me/zaihua_news/4150",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-12T10:13:53.817341+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4151": {
+      "id": "zaihua_news/4151",
+      "title": "Tibo said GPT-6.3 Astra responds fairly well to instructions with time limits.",
+      "paragraphs": [
+        "Tibo On December 12, he posted on X that GPT-6.3 Astra responds well to time-limited instructions. He suggested users try telling the model, “Hurry, I need it in 2 minutes,” or “You can take 20 minutes; this isn’t urgent, and I’d prefer the result to be polished finely.”",
+        "Tibo"
+      ],
+      "published": "2026-12-12T07:38:10+00:00",
+      "link": "https://t.me/zaihua_news/4151",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-12T10:13:53.817341+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
+    },
+    "zaihua_news/4152": {
+      "id": "zaihua_news/4152",
+      "title": "Kimi and Huawei Ascend Complete Supernode Training and Inference Adaptation for the K3.1 Pro Large Model",
+      "paragraphs": [
+        "According to the STAR Market Daily on December 12, it was learned from the 2026 Ascend Open Source Software Conference that Kimi and Huawei Ascend have completed the training and inference adaptation and collaborative optimization of the K3.1 Pro large model on Ascend supernodes. The two parties completed the model's first-day inference adaptation and completed LoRA fine-tuning verification on a 128-card Ascend Atlas 950 SuperPOD.",
+        "STAR Market Daily"
+      ],
+      "published": "2026-12-12T09:07:46+00:00",
+      "link": "https://t.me/zaihua_news/4152",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-12T10:13:53.817341+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0
     }
   },
   "alerts_sent": [
@@ -1561,6 +1701,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4144,
+  "last_seen_post_id": 4152,
   "mode": "gemini_batch_v2"
 }
