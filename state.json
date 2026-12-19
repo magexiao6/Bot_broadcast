@@ -1437,123 +1437,14 @@
     "zaihua_news/4288",
     "zaihua_news/4289",
     "zaihua_news/4290",
-    "zaihua_news/4291"
+    "zaihua_news/4291",
+    "zaihua_news/4292",
+    "zaihua_news/4293",
+    "zaihua_news/4294",
+    "zaihua_news/4295",
+    "zaihua_news/4296"
   ],
-  "pending": {
-    "zaihua_news/4292": {
-      "id": "zaihua_news/4292",
-      "title": "Apple Adds iPhone 6s Plus and iPhone XS Max to the Obsolete Products List",
-      "paragraphs": [
-        "On December 17, Apple updated its support document, adding the iPhone 6s Plus and iPhone XS Max to the obsolete (Obsolete) products list. It no longer provides hardware repairs and no longer supplies repair parts to service providers.",
-        "Under Apple's rules, products enter the vintage list five years after they are discontinued and the obsolete list after seven years. The smaller iPhone 6s and iPhone XS, because they were sold for longer, are currently still on the vintage list; Apple Stores and authorized service providers can still repair them when parts are available.",
-        "MacRumors"
-      ],
-      "published": "2026-12-19T05:04:30+00:00",
-      "link": "https://t.me/zaihua_news/4292",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/qBhq2HDvDMeCUhJbdirfqwKiLoDSTPngWRDMuwD4stgl9ve11XSpuYvMHbE8sDBSnlZfMO7oK8HxOdBd2Zu7rWtqCLOXz93eGqpHM2kZKjYUlF4K5g4I_tL0re6_ninkoVyxrwnGWdxId31mCo7HJTxc5rzKzk0CtTG6srO6y1ZVz0mkqpj9xBv4wpoFWjfdM4t-2F9iU3xxtu6MH9HFh-f8jbXgygWsmiVbbX4Rn70jhJaCOVnpu5PYxM1KwEzi-3bUTIyCIzftXuW2xz6GH_aMcWBc8C6MaBwQGvlHQDlmhwstGwbAT4roYbt2zv1-nDlYzsrnYm04kwzC4UAw2g.jpg"
-        }
-      ],
-      "media_sent": true,
-      "first_seen_at": "2026-12-19T07:18:58.450065+00:00",
-      "media_next_index": 1,
-      "text_next_index": 0,
-      "zh_parts": [
-        "苹果将 iPhone 6s Plus 和 iPhone XS Max 加入过时产品列表",
-        "12 月 17 日，苹果更新了其支持文档，将 iPhone 6s Plus 和 iPhone XS Max 加入了过时（Obsolete）产品列表。苹果不再提供硬件维修，也不再向服务提供商供应维修零件。",
-        "根据苹果的规定，产品在停售后五年进入过时产品（Vintage）列表，七年后进入过时（Obsolete）列表。较小的 iPhone 6s 和 iPhone XS 由于销售时间更长，目前仍处于过时产品（Vintage）列表中；当有零件供应时，苹果零售店和授权服务提供商仍可对其进行维修。",
-        "MacRumors"
-      ],
-      "media_failures": 0
-    },
-    "zaihua_news/4293": {
-      "id": "zaihua_news/4293",
-      "title": "Nvidia board wrote to the U.S. Congress saying that Jensen Huang was reinstated because there was no obvious successor",
-      "paragraphs": [
-        "In a letter to Senator Booker, the Nvidia board said that it had Jensen Huang return as CEO because there was no obvious successor and out of concern about the company's prospects without him.",
-        "The letter said the board began contact with the Trump administration one day after Jensen Huang resigned on November 11, and from November 12 to 16 spoke with Director of National Intelligence Clayton and Treasury Secretary Bessent. On November 22, board representatives received a reply from Vice President Vance's national security adviser Sims saying that the reinstatement did not constitute a national security risk, and the board decided that day to reinstate him.",
-        "Slashdot"
-      ],
-      "published": "2026-12-19T05:35:25+00:00",
-      "link": "https://t.me/zaihua_news/4293",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-19T07:18:58.450065+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0,
-      "zh_parts": [
-        "英伟达董事会致信美国国会称，黄仁勋之所以复职，是因为没有明显的继任者。",
-        "在致布克参议员的一封信中，英伟达董事会表示，他们让黄仁勋回归担任首席执行官，是因为没有明显的继任者，并且担心没有他公司前景堪忧。",
-        "信中称，董事会在黄仁勋于11月11日辞职后的第二天就开始与特朗普政府接触，并于11月12日至16日与国家情报总监克莱顿及财政部长贝森特进行了交谈。11月22日，董事会代表收到了副总统万斯的国家安全顾问西姆斯的回信，称其复职不构成国家安全风险，董事会遂于当日决定让他复职。",
-        "Slashdot"
-      ]
-    },
-    "zaihua_news/4294": {
-      "id": "zaihua_news/4294",
-      "title": "Perfect Mail announces that all products and services will be discontinued on January 18, 2027\nThe operator of",
-      "paragraphs": [
-        "Perfect Mail (@88.com) announced on December 19 that, due to product and business adjustments, all products and services will be discontinued at 00:00 on January 18, 2027; the web and mobile versions will stop being accessible, and functions such as sending and receiving emails and the cloud drive will be terminated.",
-        "The announcement states that users must export data such as emails and contacts themselves before then; after the deadline, they may contact customer service before March 18 to apply for assistance, and refunds and vanity number matters must also be handled before then. The operator did not announce any replacement product plans.",
-        "完美邮箱"
-      ],
-      "published": "2026-12-19T05:45:23+00:00",
-      "link": "https://t.me/zaihua_news/4294",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/jAXirY9fokz7zgGQs1ABK3pet5IQ8rxNq9JJuo4ui0FP5BHuWKk7101PZDPUokSetv1_bX3E_JVCHd9aC7bI_JKeA0OnnoaHS17W3SDbpfiqb1AY5O4EDzarEcG-C2OzpAlHoSv5PwvbAFiSifxe4dusezkekQOfgze2-Lecxu1C3H587avGyzzL_FWL_YZ6z-mGp_jesm16QO261Tm0gI3TYEWA3AlxhVQOH7qcFWI8gy5NCk1kLTpca-G4Lm7GfmolDUuID002jwIietyqbLGPa97Y34UXYywkL_h8EsnX5AachNF3R9Y4p7qmWns-V4v1RSm3KkDq2A57lYQHqg.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-19T07:18:58.450065+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0,
-      "zh_parts": [
-        "Perfect Mail 宣布所有产品和服务将于 2027 年 1 月 18 日停止运营。该运营商",
-        "Perfect Mail (@88.com) 于 12 月 19 日宣布，因产品及业务调整，将于 2027 年 1 月 18 日 00:00 起停止所有产品与服务；届时网页版和移动版将无法访问，邮件收发及云盘等功能也将终止。",
-        "公告指出，用户需在此日期前自行导出邮件和联系人等数据；截止日期后，用户可在 3 月 18 日前联系客服申请协助，退款及靓号相关事宜也需在此前处理完毕。该运营商未公布任何替代产品计划。",
-        "完美邮箱"
-      ]
-    },
-    "zaihua_news/4295": {
-      "id": "zaihua_news/4295",
-      "title": "Tencent WorkBuddy's built-in models gain access to Alibaba's Qwen4-Max, with priority access for subscribers",
-      "paragraphs": [
-        "Tencent WorkBuddy announced on December 19 that its built-in models have been integrated with Alibaba's latest-generation Qwen large model, Qwen4-Max. The model has 2.4 trillion parameters, native vision capabilities, and supports a million-token context window.",
-        "Due to resource constraints, subscribers currently get priority access; Tencent says it will gradually open access to all users once resources become available. The interface shows that Qwen4-Max's consumption rate is 0.53x.",
-        "IT之家"
-      ],
-      "published": "2026-12-19T06:25:50+00:00",
-      "link": "https://t.me/zaihua_news/4295",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-19T07:18:58.450065+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4296": {
-      "id": "zaihua_news/4296",
-      "title": "🤖 ChatGPT will reset tomorrow morning, wishing everyone a Merry Christmas in advance",
-      "paragraphs": [
-        "Tibo posted on X that the ChatGPT reset will be completed by 4 PM Pacific Time tomorrow (8 AM Beijing Time on Sunday), “Merry GPT-6.3 Astra”",
-        "Tibo"
-      ],
-      "published": "2026-12-19T06:33:23+00:00",
-      "link": "https://t.me/zaihua_news/4296",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn1.telesco.pe/file/f9C15JsQtixf5o-5szajYOOc6lU-48nntCu_3Y8aaB75Tr7NaMQHxJR8FXs7pyUbyygNPnH8nKliOspYgBBYmCHYnVwZhTnYkiaHO_c7lMBHiDoHhwp-IsfS0DMNaCrlc32p0Llra0X6wPr6fBHxRRiII8syMVXH7YkdoFbo8StAnqOG0VgWwuCKeZKozzs5UIX-1TfoxdZlCfaY7s_X4p_9BLFSeL2WtnRQ7jI9Cs8JH0jGXJa5_H-juSDMy7GYMkgxzQEalW35lAgE51BghbdzI2u1usk7Qjwk1-Kg44GGvuc-8N8Jy3tjZZpLV47uiIN9iqZsIgGR5nAcs3UeAg.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-19T07:18:58.450065+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    }
-  },
+  "pending": {},
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
