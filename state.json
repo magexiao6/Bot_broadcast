@@ -1536,123 +1536,15 @@
     "zaihua_news/4395",
     "zaihua_news/4396",
     "zaihua_news/4397",
-    "zaihua_news/4398"
+    "zaihua_news/4398",
+    "zaihua_news/4399",
+    "zaihua_news/4400",
+    "zaihua_news/4401",
+    "zaihua_news/4402",
+    "zaihua_news/4403",
+    "zaihua_news/4404"
   ],
-  "pending": {
-    "zaihua_news/4399": {
-      "id": "zaihua_news/4399",
-      "title": "ChatGPT Android app code shows that long-pressing the power button may invoke Dot voice conversation",
-      "paragraphs": [
-        "OpenAI is developing a shortcut to long-press an Android phone's power button and talk directly with personal assistant Dot. Android Authority found the relevant code in ChatGPT app version v1.2026.356, and using it is expected to require setting ChatGPT as the phone's default digital assistant.",
-        "The feature has not yet launched, and OpenAI has not announced whether or when it will be released.",
-        "Android Headlines"
-      ],
-      "published": "2026-12-24T08:20:42+00:00",
-      "link": "https://t.me/zaihua_news/4399",
-      "media": [],
-      "media_sent": true,
-      "first_seen_at": "2026-12-24T15:05:30.415692+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0,
-      "zh_parts": [
-        "ChatGPT Android应用代码显示，长按电源键可能会唤起Dot语音对话。",
-        "OpenAI正在开发一种快捷方式，允许用户通过长按安卓手机的电源键直接与个人助理Dot进行对话。Android Authority在ChatGPT应用v1.2026.356版本中发现了相关代码，预计使用该功能需要将ChatGPT设置为手机的默认数字助理。",
-        "该功能尚未推出，OpenAI也未宣布是否或何时会发布此功能。",
-        "Android Headlines"
-      ]
-    },
-    "zaihua_news/4400": {
-      "id": "zaihua_news/4400",
-      "title": "China Manned Space Agency publicly solicits logos for seven 2027 flight missions",
-      "paragraphs": [
-        "The China Manned Space Agency launched on December 24 the solicitation for logos for 2027 flight missions, covering seven missions: Shenzhou-25, Shenzhou-26, Tianzhou-11, Qingzhou-1, Long March 10 technical verification, Chang'e-7, and Lanyue-1, with the deadline at 12:00 on January 24, 2027.",
-        "One proposal will be selected for each mission; adopted works must transfer copyright free of charge, and authors may go to the launch site to observe a crewed launch. The announcement said that the Mengzhou-1 flight test has been adjusted to be implemented in 2027, and its logo was solicited earlier.",
-        "China Manned Space Engineering Network"
-      ],
-      "published": "2026-12-24T08:51:47+00:00",
-      "link": "https://t.me/zaihua_news/4400",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn5.telesco.pe/file/Y44ic7Z5a_VgJehHERFl_CckVfG8g8R1G2OvqAghgX5sO4WS6ti3a3VsyPFdirDAZiljmlApwE87aaaHMh6Cea3s_tQcdm_ihkvxssEeiu-PPnVEV2cg8DE-Grzw1_2oiC7a27_rG6SVXRLY-5WZEVcUr0eYTBsCZQg1blNGrkj_MUmSD1sVDGB8oleyKpr3dckkTL8lN7bu7xT8B029MWla-j8G8_5-zgTev4A1xrl90vwxTgn2plZ4eP5XJ8owWYWP7KIPoXnBJoAHO-jgc49Y6mdRTyAh-Bsc4CNj0V2gfkrUXvYYXH9pjS2L74N0C19OHh2whDttaC6gNovZXA.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-24T15:05:30.415692+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0,
-      "zh_parts": [
-        "中国载人航天工程办公室公开征集2027年度七次飞行任务标识",
-        "中国载人航天工程办公室于12月24日启动了2027年度飞行任务标识征集活动，涵盖神舟二十五号、神舟二十六号、天舟十一号、青舟一号、长征十号技术验证、嫦娥七号以及揽月一号共七次任务，截止时间为2027年1月24日12时。",
-        "每项任务将选出一份方案；入选作品需无偿转让版权，作者可前往发射场观看载人发射。公告指出，梦舟一号飞行试验已调整至2027年实施，其标识已先行征集。",
-        "中国载人航天工程网"
-      ]
-    },
-    "zaihua_news/4401": {
-      "id": "zaihua_news/4401",
-      "title": "Claude Code Projects now supports messaging between projects",
-      "paragraphs": [
-        "Claude Code Projects now supports messaging between projects. Each project has an independent context, and when needed, users can directly ask Claude to send a message to another project and bring the result back to the current conversation.",
-        "This feature is available to Pro, Max, and Ultra users.",
-        "ClaudeDevs"
-      ],
-      "published": "2026-12-24T09:31:42+00:00",
-      "link": "https://t.me/zaihua_news/4401",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-24T15:05:30.415692+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4402": {
-      "id": "zaihua_news/4402",
-      "title": "Reuters: From RMB 14.2 billion in state capital commitments to a JD.com rescue, Dreame's expansion dream is shattered",
-      "paragraphs": [
-        "Reuters, citing about 20 people familiar with the matter and internal sources, reported that Dreame has shelved its plan for a Hong Kong IPO in 2027 (with a previous-round valuation of about RMB 70 billion). Its expansion has relied heavily on local state capital—among 29 funds affiliated with its Sky Factory, 23 received local government investment, with cumulative commitments of RMB 14.2 billion invested in more than 80 startups; former employees said it treated government funds as an \"alternative source of income,\" and Yu Hao even asked employees to pressure the government, saying \"The Suzhou government must support us for free.\"",
-        "Yu Hao had previously made high-profile claims about building a USD 100 trillion ecosystem, having more satellites than Musk, and even demanded that an aviation division with no aircraft launch a China-US route before CES in January 2027. But after local fund approvals tightened in June this year, Dreame's funding pipeline was blocked and it faced debt collection, and it successively shut down its satellite, car-making, and aviation businesses; internal software showed that employees plunged by about 10,000 to 13,000 within four months, and it ultimately turned to JD.com for a bailout.",
-        "Reuters"
-      ],
-      "published": "2026-12-24T10:18:22+00:00",
-      "link": "https://t.me/zaihua_news/4402",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-24T15:05:30.415692+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4403": {
-      "id": "zaihua_news/4403",
-      "title": "Tencent confirms Youtu Lab will undergo organizational adjustment, with research and business integrated into business organizations",
-      "paragraphs": [
-        "According to a Lanjinger News report, in response to online rumors that \"Tencent is shutting down Youtu Lab,\" Tencent responded that Youtu Lab will undergo organizational adjustment, and the related research and business will be integrated into the business organization system to strengthen the efficiency of research and product collaboration.",
-        "Tencent said that the rapid development of large model technology has imposed new requirements on AI R&D efficiency and business operations. Youtu Lab was founded in 2012, initially focusing on computer vision, and later gradually expanded to multimodal large models and agents.",
-        "36Kr"
-      ],
-      "published": "2026-12-24T11:15:58+00:00",
-      "link": "https://t.me/zaihua_news/4403",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-24T15:05:30.415692+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    },
-    "zaihua_news/4404": {
-      "id": "zaihua_news/4404",
-      "title": "TrendForce forecasts Samsung's 2027 HBM revenue share to rise to 40%, surpassing SK Hynix",
-      "paragraphs": [
-        "TrendForce's latest research forecasts that Samsung's 2027 high-bandwidth memory (HBM) revenue share will rise from 34% in 2026 to 40%, regaining first place; SK Hynix will fall from 45% to 32%, and Micron will rise from 21% to 23%.",
-        "The firm believes Samsung's growth comes from stable HBM4 performance, ramp-up of new platforms, Google ASIC demand driving HBM3e, and rising volumes and prices. SK Hynix's HBM4 pricing differs from that of other suppliers, and with Nvidia accounting for a high share of shipments, contract price increases are limited.",
-        "Longbridge"
-      ],
-      "published": "2026-12-24T12:18:14+00:00",
-      "link": "https://t.me/zaihua_news/4404",
-      "media": [],
-      "media_sent": false,
-      "first_seen_at": "2026-12-24T15:05:30.415692+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    }
-  },
+  "pending": {},
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
