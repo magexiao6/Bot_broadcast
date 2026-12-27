@@ -1590,9 +1590,77 @@
     "zaihua_news/4450",
     "zaihua_news/4451",
     "zaihua_news/4452",
-    "zaihua_news/4453"
+    "zaihua_news/4453",
+    "zaihua_news/4454",
+    "zaihua_news/4455",
+    "zaihua_news/4456"
   ],
-  "pending": {},
+  "pending": {
+    "zaihua_news/4457": {
+      "id": "zaihua_news/4457",
+      "title": "AgiBot, the company under Zhihui Jun, will release the world's first embodied intelligence idol",
+      "paragraphs": [
+        "AgiBot has previewed its ultra-humanoid high-level intelligent robot NORA, which will make its global debut on December 29. It is officially positioned as the world's first embodied idol. The launch event will be livestreamed simultaneously at 14:30 on December 29 on the AgiBot AGIBOT WeChat Channels, Bilibili, and Xiaohongshu.",
+        "Bilibili |Beijing Business Today"
+      ],
+      "published": "2026-12-27T12:18:51+00:00",
+      "link": "https://t.me/zaihua_news/4457",
+      "media": [],
+      "media_sent": true,
+      "first_seen_at": "2026-12-27T15:02:48.320994+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0,
+      "zh_parts": [
+        "稚晖君旗下的智元机器人公司（AgiBot）将发布全球首个具身智能偶像。",
+        "智元机器人已预告其超人形高阶智能机器人NORA，该产品将于12月29日全球首发。它被官方定位为全球首个具身智能偶像。发布会将于12月29日14:30在智元机器人AGIBOT微信视频号、Bilibili及小红书平台同步直播。",
+        "Bilibili | 北京商报"
+      ]
+    },
+    "zaihua_news/4458": {
+      "id": "zaihua_news/4458",
+      "title": "South Korea's \"AI for All\" has been online for 12 days and has frequently made common-sense errors; three major companies add training to rectify the problems",
+      "paragraphs": [
+        "According to a Yonhap News report on December 27, South Korea's Ministry of Science and ICT said that since \"AI for All\" launched on December 15 local time, it has repeatedly produced reasoning errors, and SK Telecom, KT, and Kakao have carried out rectification through measures such as additional model training.",
+        "For example, when a user asked whether to walk or drive to a car wash 50 meters from home, the AI recommended walking because the \"distance is very close\"; when asked \"which is larger, 9.11 or 9.9,\" it answered \"9.11 is larger.\" The development team has added training on 102 sets of similar question-and-answer data and supplemented 1,000 common-sense data entries for questions about Korean history and culture.",
+        "Yonhap News"
+      ],
+      "published": "2026-12-27T12:55:40+00:00",
+      "link": "https://t.me/zaihua_news/4458",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-27T15:02:48.320994+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0,
+      "zh_parts": [
+        "韩国“AI for All”上线12天频频出现常识性错误；三大公司增加训练以纠正问题",
+        "据韩联社12月27日报道，韩国科学技术信息通信部表示，自“AI for All”于当地时间12月15日上线以来，它多次出现推理错误，SK电讯、KT和Kakao已通过增加模型训练等措施进行了整改。",
+        "例如，当用户询问去距离家50米的洗车店是步行还是开车时，AI因“距离很近”而建议步行；当被问及“9.11和9.9哪个更大”时，它回答“9.11更大”。开发团队已针对102组类似问答数据进行了补充训练，并增加了1000条关于韩国历史和文化的常识性数据。",
+        "韩联社"
+      ]
+    },
+    "zaihua_news/4459": {
+      "id": "zaihua_news/4459",
+      "title": "OpenAI says its AI has proved a stronger form of the BSD conjecture",
+      "paragraphs": [
+        "OpenAI says its internal AI has proved a stronger form of the Birch and Swinnerton-Dyer conjecture (BSD conjecture), which is one of the seven Millennium Prize Problems. The result has been published on GitHub, only six days after it proposed a proof of a weaker form on December 19.",
+        "Both proofs still require independent review and verification. The model proposed two new mathematical theories during the process, one of which alone spans four companion long papers; Abhishek Saha, a mathematics professor in London, said this shows signs resembling recursive self-improvement.",
+        "The Decoder"
+      ],
+      "published": "2026-12-27T13:54:10+00:00",
+      "link": "https://t.me/zaihua_news/4459",
+      "media": [],
+      "media_sent": false,
+      "first_seen_at": "2026-12-27T15:02:48.320994+00:00",
+      "media_next_index": 0,
+      "text_next_index": 0,
+      "zh_parts": [
+        "OpenAI 表示其人工智能已经证明了 BSD 猜想的一个更强形式",
+        "OpenAI 表示其内部人工智能已经证明了 BSD 猜想（Birch and Swinnerton-Dyer conjecture），这是七大千禧年数学难题之一。该结果已在 GitHub 上发布，距离其 12 月 19 日提出一个较弱形式的证明仅过去了六天。",
+        "这两个证明仍需要独立的审查和验证。该模型在此过程中提出了两个新的数学理论，其中仅其中一个就涵盖了四篇配套的长篇论文；伦敦的一位数学教授 Abhishek Saha 表示，这显示出类似于递归自我改进的迹象。",
+        "The Decoder"
+      ]
+    }
+  },
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
@@ -1814,6 +1882,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4453,
+  "last_seen_post_id": 4459,
   "mode": "gemini_batch_v2"
 }
