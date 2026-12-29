@@ -1628,7 +1628,16 @@
     "zaihua_news/4493",
     "zaihua_news/4494",
     "zaihua_news/4495",
-    "zaihua_news/4496"
+    "zaihua_news/4496",
+    "zaihua_news/4497",
+    "zaihua_news/4498",
+    "zaihua_news/4499",
+    "zaihua_news/4500",
+    "zaihua_news/4501",
+    "zaihua_news/4502",
+    "zaihua_news/4503",
+    "zaihua_news/4507",
+    "zaihua_news/4508"
   ],
   "pending": {},
   "alerts_sent": [
@@ -1852,6 +1861,6 @@
     "zaihua_news/3033",
     "zaihua_news/3034"
   ],
-  "last_seen_post_id": 4496,
+  "last_seen_post_id": 4508,
   "mode": "gemini_batch_v2"
 }
