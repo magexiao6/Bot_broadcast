@@ -1682,42 +1682,11 @@
     "zaihua_news/4555",
     "zaihua_news/4556",
     "zaihua_news/4557",
-    "zaihua_news/4558"
+    "zaihua_news/4558",
+    "zaihua_news/4559",
+    "zaihua_news/4560"
   ],
-  "pending": {
-    "zaihua_news/4559": {
-      "id": "zaihua_news/4559",
-      "title": "With 3 hours left until the end of 2026, have all the wishes everyone made at the beginning of the year come true?😤",
-      "paragraphs": [],
-      "published": "2026-12-31T13:00:15+00:00",
-      "link": "https://t.me/zaihua_news/4559",
-      "media": [],
-      "media_sent": true,
-      "first_seen_at": "2026-12-31T18:01:27.849099+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0,
-      "zh_parts": [
-        "距离2026年结束还有3个小时，大家年初许下的愿望都实现了吗？😤"
-      ]
-    },
-    "zaihua_news/4560": {
-      "id": "zaihua_news/4560",
-      "title": "May everyone in the new year have light in their eyes, dreams in their hearts, and love by their side.",
-      "paragraphs": [],
-      "published": "2026-12-31T16:00:15+00:00",
-      "link": "https://t.me/zaihua_news/4560",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://cdn4.telesco.pe/file/E7rL78C9Ym-t1mhZysL-mGAMs3uK7rTEceM4RmNwB1UYWYSEDrJCi8GRZRFnjPwQ1Kv-WiFdJruVs8d2hOhwIubSEjB9TFEXL21PSo4OUExyNKWVnxq231N8nRMcihRqWifjpDypCwuzRjX6favv959Tpa6PvSzUzMwQLGcEnplRPf7XYrhycmre4qHIrmCdQowUmArTgcuOqbwbzUH49FWqLILDMeXpx9x8rStDk5sxGyl1NjmzyEb1_Ruo5LSFIpphuA0sadJYSrva9ja0sZ06iJOQLjqITJqXaYpKL8JJRyq_8PUYtS1yySdXCaEuzdXDrE9SUE8rI_cqgzZLwA.jpg"
-        }
-      ],
-      "media_sent": false,
-      "first_seen_at": "2026-12-31T18:01:27.849099+00:00",
-      "media_next_index": 0,
-      "text_next_index": 0
-    }
-  },
+  "pending": {},
   "alerts_sent": [
     "zaihua_news/2970:no_match",
     "zaihua_news/2999:no_match",
